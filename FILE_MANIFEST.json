@@ -1,103 +1,104 @@
 {
-  "package": "dashboard_overnight_2026-11-27",
-  "sc_v": "20261129-bill20261127",
-  "generated_at_stock": "2026-11-29T01:29:32.189323+08:00",
-  "generated_at_pack": "2026-11-29T01:32:36.875150+08:00",
+  "package": "dashboard_overnight_2026-11-28",
+  "sc_v": "20261130-bill20261128",
+  "generated_at_stock": "2026-11-30T01:40:28.831840+08:00",
+  "generated_at_pack": "2026-11-30T01:43:08.078007+08:00",
   "invariants": {
-    "n_customers": 4439,
-    "n_unique_uids": 4356,
-    "sum_net": 452348.22,
-    "sum_gmv": 536158.33,
-    "sum_refund": 28293.5,
-    "bill_day_max": 20261127,
-    "as_of_end": "2026-11-27 23:59:59",
+    "n_customers": 4471,
+    "n_unique_uids": 4388,
+    "sum_net": 455540.76,
+    "sum_gmv": 540710.43,
+    "sum_refund": 28966.7,
+    "bill_day_max": 20261128,
+    "as_of_end": "2026-11-28 23:59:59",
     "blacklist_paths": 365,
     "blacklist_uids": 360,
     "card_blacklist_n": 17
   },
   "status_counts": {
-    "空白": 78,
+    "空白": 110,
     "已过期": 376,
     "生效中": 3641,
     "收单": 344
   },
-  "status_vs_bill20261126": {
-    "new_paths": 25,
+  "status_vs_bill20261127": {
+    "new_paths": 32,
     "gone": 0,
-    "delta_n": 25,
-    "delta_uid": 25,
-    "delta_net": 4261.51,
-    "delta_gmv": 5166.1,
-    "delta_refund": 299.2,
+    "delta_n": 32,
+    "delta_uid": 32,
+    "delta_net": 3192.54,
+    "delta_gmv": 4552.1,
+    "delta_refund": 673.2,
     "delta_status": {
       "生效中": 0,
       "收单": 0,
       "已过期": 0,
-      "空白": 25
+      "空白": 32
     },
     "status_migrations_existing_paths": 0,
     "new_tier_vip": {
-      "14.9|VIP_WEEK_199_RETENTION": 8,
-      "19.9|VIP_WEEK": 15,
-      "99.9半年|VIP_YEAR": 2
+      "19.9|VIP_WEEK": 23,
+      "14.9|VIP_WEEK_199_RETENTION": 7,
+      "19.9|VIP_WEEK_RETENTION2": 1,
+      "99.9半年|VIP_YEAR": 1
     },
-    "note": "25 new paths are all 11-27 first purchases (15x$19.9 VIP_WEEK, 8x$14.9 VIP_WEEK_199_RETENTION, 2x$99.9半年 VIP_YEAR), matching that day's 25 first-purchase orders. All 25 are blank because official plans snapshot is still subscription_plans_20261124 (Created cutoff 2026-11-24 14:01:25 Asia/Shanghai). The previous 53 blank remain blank. Existing paths have no status migration (gone=0, migr=0). 生效中/收单/已过期 unchanged at 3641/344/376. MMC refresh still paused; plans/blacklist still 20261124. Official 11-28 payin is not on the admin bill-files page — do not invent that day."
+    "note": "32 new paths are all 11-28 first purchases (24x$19.9: 23 VIP_WEEK + 1 VIP_WEEK_RETENTION2; 7x$14.9 VIP_WEEK_199_RETENTION; 1x$99.9半年 VIP_YEAR), matching that day's 32 first-purchase orders. All 32 are blank because official plans snapshot is still subscription_plans_20261124 (Created cutoff 2026-11-24 14:01:25 Asia/Shanghai). The previous 78 blank remain blank. Existing paths have no status migration (gone=0, migr=0). 生效中/收单/已过期 unchanged at 3641/344/376. MMC refresh still paused; plans/blacklist still 20261124. Official 11-29 payin is not on the admin bill-files page — do not invent that day."
   },
   "files": [
     {
       "name": "index.html",
-      "bytes": 2424508,
-      "sha256": "a2fd639ec3b13985681547cdb0a63cdf10c1fbff35b2e199b9ab61883e36687e"
+      "bytes": 2440215,
+      "sha256": "440a32a00297c5a045c81dc295eb6e91978bfda0b0e287e8fed1e39089f1c1ae"
     },
     {
       "name": "payback.html",
       "bytes": 15118,
-      "sha256": "f336d28e6436deab7da8905e703f5bf5332f1165444c187d3d9f238a8b7fa568"
+      "sha256": "2e890a40f6c8b4f5713315949deac1be0d6f1da945266a021b7afc8cb6a0e887"
     },
     {
       "name": "finance.html",
-      "bytes": 10786,
-      "sha256": "489cd58db3f969ed7746b1b4cb1c8f16633f69e063c58a4012b31f7e1395be1a"
+      "bytes": 10789,
+      "sha256": "5c0122b0eeccd045dc2ad7cd92abdd471772efdb2d68a5a347251374878d4610"
     },
     {
       "name": "customers.html",
       "bytes": 35599,
-      "sha256": "3f44735e9759fb4aaf02987896d510c4cbad87f0b08d0d91947fee5294a030df"
+      "sha256": "16b4a57b912ad82daa0214bed241d9566f1535cf0ce481ec97da74bc3b649982"
     },
     {
       "name": "stock_customers.json",
-      "bytes": 2859536,
-      "sha256": "adf9a81bc84ef6c93eee6cdf1c11496ebfd93787f4478c1c788cdd106b5adb0f"
+      "bytes": 2879679,
+      "sha256": "848a1a9d6663c32173c741f9f4f05b3db77c55bc8189bfc8f3d68f33164ce880"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 862506,
-      "sha256": "cada4f3b2f8296ffed59287542363450bcb0c12c2161322d6e84a0f92df20bc2"
+      "bytes": 868312,
+      "sha256": "465e282a06f356222de6fe3cc9d3e68918dc84fe00a0e4b0bbb44697e8c6d817"
     },
     {
       "name": "stock_customers_meta.json",
-      "bytes": 10702,
-      "sha256": "a3b2eaeb94332b14f676ab4e6d2136d2ad9042e450336e34985e397cfca9d6f0"
+      "bytes": 10703,
+      "sha256": "785bce3b42f6ed4b802b37fb2a31154faaab6239f33e22393eb7f5c1bbc06dc8"
     },
     {
       "name": "refund_by_tier_embed.json",
-      "bytes": 3982,
-      "sha256": "0e1aa9f1921252c39c09242c003e4cf858eb4fd754b1314392e8af27c47c5a2e"
+      "bytes": 3978,
+      "sha256": "eb272f3b229d0b2feb02d0634c280babd28110e562fb48b04aca42531a202af7"
     },
     {
       "name": "refund_by_tier.json",
-      "bytes": 5062,
-      "sha256": "24f75062b5e0c94796c6e0b63c79e71864442eb928d578ed49b581b83feff464"
+      "bytes": 5058,
+      "sha256": "db5c159e3bb8844cbd82faa3e3d3d80884e2c9c858902d61cd12b1dd1c1e7f90"
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 1883924,
-      "sha256": "2cb79b5b64e159b631f5c81820728724309f8d755156dca23fce3e85d5817cfd"
+      "bytes": 1896193,
+      "sha256": "26dcf793032c6db5761b0fa4f0e2594c923190f5fda7883e24e07a65242625fc"
     },
     {
       "name": "ops_spend_embed.json",
-      "bytes": 53264,
-      "sha256": "d71df5a8a7b6ea7f3944ebf0407b65f1eb6014fe07c91b061961424b1ff186e9"
+      "bytes": 53293,
+      "sha256": "172fa56b31d1d35442d0783eb18def7d11f6c22c80514e240e558be9ab28cc6b"
     },
     {
       "name": "card_blacklist.json",
