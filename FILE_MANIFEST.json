@@ -1,104 +1,103 @@
 {
-  "package": "dashboard_overnight_2026-11-28",
-  "sc_v": "20261130-bill20261128",
-  "generated_at_stock": "2026-11-30T01:40:28.831840+08:00",
-  "generated_at_pack": "2026-11-30T01:43:08.078007+08:00",
+  "package": "dashboard_overnight_2026-11-29",
+  "sc_v": "20261201-bill20261129",
+  "generated_at_stock": "2026-12-01T01:38:43.962198+08:00",
+  "generated_at_pack": "2026-12-01T01:43:06.783036+08:00",
   "invariants": {
-    "n_customers": 4471,
-    "n_unique_uids": 4388,
-    "sum_net": 455540.76,
-    "sum_gmv": 540710.43,
-    "sum_refund": 28966.7,
-    "bill_day_max": 20261128,
-    "as_of_end": "2026-11-28 23:59:59",
+    "n_customers": 4488,
+    "n_unique_uids": 4405,
+    "sum_net": 458798.35,
+    "sum_gmv": 544405.63,
+    "sum_refund": 29046.5,
+    "bill_day_max": 20261129,
+    "as_of_end": "2026-11-29 23:59:59",
     "blacklist_paths": 365,
     "blacklist_uids": 360,
     "card_blacklist_n": 17
   },
   "status_counts": {
-    "空白": 110,
-    "已过期": 376,
+    "空白": 126,
+    "已过期": 377,
     "生效中": 3641,
     "收单": 344
   },
-  "status_vs_bill20261127": {
-    "new_paths": 32,
+  "status_vs_bill20261128": {
+    "new_paths": 17,
     "gone": 0,
-    "delta_n": 32,
-    "delta_uid": 32,
-    "delta_net": 3192.54,
-    "delta_gmv": 4552.1,
-    "delta_refund": 673.2,
+    "delta_n": 17,
+    "delta_uid": 17,
+    "delta_net": 3257.59,
+    "delta_gmv": 3695.2,
+    "delta_refund": 79.8,
     "delta_status": {
       "生效中": 0,
       "收单": 0,
-      "已过期": 0,
-      "空白": 32
+      "已过期": 1,
+      "空白": 16
     },
     "status_migrations_existing_paths": 0,
     "new_tier_vip": {
-      "19.9|VIP_WEEK": 23,
+      "19.9|VIP_WEEK": 8,
       "14.9|VIP_WEEK_199_RETENTION": 7,
-      "19.9|VIP_WEEK_RETENTION2": 1,
-      "99.9半年|VIP_YEAR": 1
+      "99.9半年|VIP_YEAR": 2
     },
-    "note": "32 new paths are all 11-28 first purchases (24x$19.9: 23 VIP_WEEK + 1 VIP_WEEK_RETENTION2; 7x$14.9 VIP_WEEK_199_RETENTION; 1x$99.9半年 VIP_YEAR), matching that day's 32 first-purchase orders. All 32 are blank because official plans snapshot is still subscription_plans_20261124 (Created cutoff 2026-11-24 14:01:25 Asia/Shanghai). The previous 78 blank remain blank. Existing paths have no status migration (gone=0, migr=0). 生效中/收单/已过期 unchanged at 3641/344/376. MMC refresh still paused; plans/blacklist still 20261124. Official 11-29 payin is not on the admin bill-files page — do not invent that day."
+    "note": "17 new paths are all 11-29 first purchases (8x$19.9 VIP_WEEK, 7x$14.9 VIP_WEEK_199_RETENTION, 2x$99.9半年 VIP_YEAR), matching that day's 17 first-purchase orders. 16 are blank because official plans snapshot is still subscription_plans_20261124 (Created cutoff 2026-11-24 14:01:25 Asia/Shanghai). UID 475836 ($19.9 VIP_WEEK, first purchase 2026-11-29 06:39:04) is 已过期: official 1 WEEK plan created 2026-11-20 12:47:14 is EXPIRED in the 20261124 snapshot; not on the UID blacklist. Do not recast it as 空白. The previous 110 blank remain blank. Existing paths have no status migration (gone=0, migr=0). 生效中/收单 unchanged at 3641/344; 已过期 377. 半年包存量 93. MMC refresh still paused; plans/blacklist still 20261124. Official 11-30 payin is not on the admin bill-files page (暂无数据) — do not invent that day."
   },
   "files": [
     {
       "name": "index.html",
-      "bytes": 2440215,
-      "sha256": "440a32a00297c5a045c81dc295eb6e91978bfda0b0e287e8fed1e39089f1c1ae"
+      "bytes": 2454597,
+      "sha256": "1c6e884247fa017f247d39ec05716528087e04a64c1fbcdf5687069c322c8a78"
     },
     {
       "name": "payback.html",
-      "bytes": 15118,
-      "sha256": "2e890a40f6c8b4f5713315949deac1be0d6f1da945266a021b7afc8cb6a0e887"
+      "bytes": 15120,
+      "sha256": "1fde867bf5a30999d310416e8606db153afab1c06d62bce2369534c4f7003324"
     },
     {
       "name": "finance.html",
-      "bytes": 10789,
-      "sha256": "5c0122b0eeccd045dc2ad7cd92abdd471772efdb2d68a5a347251374878d4610"
+      "bytes": 10786,
+      "sha256": "0a4ab4431e6206b81ebc50e4d000543a3752b4c4eaa0a04542c601ed56af7ae3"
     },
     {
       "name": "customers.html",
       "bytes": 35599,
-      "sha256": "16b4a57b912ad82daa0214bed241d9566f1535cf0ce481ec97da74bc3b649982"
+      "sha256": "450f5b517deaf58417c4f18fdb643ab29c93f92d713798c3b4d6a6f9bd66b3d6"
     },
     {
       "name": "stock_customers.json",
-      "bytes": 2879679,
-      "sha256": "848a1a9d6663c32173c741f9f4f05b3db77c55bc8189bfc8f3d68f33164ce880"
+      "bytes": 2890502,
+      "sha256": "28df4aff6768f9ae3925221c9232a96fbb5603fe595c2b319f165f760ab1e4e8"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 868312,
-      "sha256": "465e282a06f356222de6fe3cc9d3e68918dc84fe00a0e4b0bbb44697e8c6d817"
+      "bytes": 871519,
+      "sha256": "b665d95fa6c49dc39e84c7390aff434e2533d94b2b34e38a641c5406eaec5fbc"
     },
     {
       "name": "stock_customers_meta.json",
       "bytes": 10703,
-      "sha256": "785bce3b42f6ed4b802b37fb2a31154faaab6239f33e22393eb7f5c1bbc06dc8"
+      "sha256": "15d5f4ecfe235adcedab975e2806ad86045d19d10e546b633f0c7b5ae45438d4"
     },
     {
       "name": "refund_by_tier_embed.json",
-      "bytes": 3978,
-      "sha256": "eb272f3b229d0b2feb02d0634c280babd28110e562fb48b04aca42531a202af7"
+      "bytes": 3982,
+      "sha256": "441e9280c0d31cc18baf4470c24bd9f866730923dde867a7d3d5e8b55bac0678"
     },
     {
       "name": "refund_by_tier.json",
-      "bytes": 5058,
-      "sha256": "db5c159e3bb8844cbd82faa3e3d3d80884e2c9c858902d61cd12b1dd1c1e7f90"
+      "bytes": 5062,
+      "sha256": "6e03472fa13bde450459d50c3f13b47481169318047f3b4b5268c99cba7b3020"
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 1896193,
-      "sha256": "26dcf793032c6db5761b0fa4f0e2594c923190f5fda7883e24e07a65242625fc"
+      "bytes": 1908491,
+      "sha256": "8578a64e0c0065086f60abc6f30c532ad262407e1edfa75a8958b7e418fac588"
     },
     {
       "name": "ops_spend_embed.json",
-      "bytes": 53293,
-      "sha256": "172fa56b31d1d35442d0783eb18def7d11f6c22c80514e240e558be9ab28cc6b"
+      "bytes": 53324,
+      "sha256": "95196d547659e889c70853a459a45db99ea3e8963eb949f67de3ab6e8d80bf2d"
     },
     {
       "name": "card_blacklist.json",
