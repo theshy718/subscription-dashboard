@@ -1,83 +1,92 @@
 {
-  "package": "dashboard_overnight_2026-11-29",
-  "sc_v": "20261201-bill20261129",
-  "generated_at_stock": "2026-12-01T01:38:43.962198+08:00",
-  "generated_at_pack": "2026-12-01T01:43:06.783036+08:00",
+  "package": "dashboard_overnight_2026-12-03",
+  "sc_v": "20261206-bill20261203",
+  "generated_at_stock": "2026-12-06T01:29:31.502102+08:00",
+  "generated_at_pack": "2026-12-06T01:32:38.694593+08:00",
   "invariants": {
-    "n_customers": 4488,
-    "n_unique_uids": 4405,
-    "sum_net": 458798.35,
-    "sum_gmv": 544405.63,
-    "sum_refund": 29046.5,
-    "bill_day_max": 20261129,
-    "as_of_end": "2026-11-29 23:59:59",
-    "blacklist_paths": 365,
-    "blacklist_uids": 360,
-    "card_blacklist_n": 17
+    "n_customers": 4572,
+    "n_unique_uids": 4489,
+    "sum_net": 471898.81,
+    "sum_gmv": 560944.83,
+    "sum_refund": 30318.2,
+    "bill_day_max": 20261203,
+    "as_of_end": "2026-12-03 23:59:59",
+    "blacklist_paths": 399,
+    "blacklist_uids": 393,
+    "card_blacklist_n": 18
   },
   "status_counts": {
-    "空白": 126,
-    "已过期": 377,
-    "生效中": 3641,
+    "空白": 31,
+    "已过期": 372,
+    "生效中": 3825,
     "收单": 344
   },
-  "status_vs_bill20261128": {
-    "new_paths": 17,
+  "status_vs_bill20261201": {
+    "new_paths": 54,
     "gone": 0,
-    "delta_n": 17,
-    "delta_uid": 17,
-    "delta_net": 3257.59,
-    "delta_gmv": 3695.2,
-    "delta_refund": 79.8,
+    "delta_n": 54,
+    "delta_uid": 54,
+    "delta_net": 6963.2,
+    "delta_gmv": 8895.0,
+    "delta_refund": 678.3,
     "delta_status": {
-      "生效中": 0,
       "收单": 0,
+      "生效中": 24,
       "已过期": 1,
-      "空白": 16
+      "空白": 29
     },
     "status_migrations_existing_paths": 0,
-    "new_tier_vip": {
-      "19.9|VIP_WEEK": 8,
-      "14.9|VIP_WEEK_199_RETENTION": 7,
-      "99.9半年|VIP_YEAR": 2
+    "migrations": {},
+    "new_days": {
+      "2026-12-03": 24,
+      "2026-12-02": 30
     },
-    "note": "17 new paths are all 11-29 first purchases (8x$19.9 VIP_WEEK, 7x$14.9 VIP_WEEK_199_RETENTION, 2x$99.9半年 VIP_YEAR), matching that day's 17 first-purchase orders. 16 are blank because official plans snapshot is still subscription_plans_20261124 (Created cutoff 2026-11-24 14:01:25 Asia/Shanghai). UID 475836 ($19.9 VIP_WEEK, first purchase 2026-11-29 06:39:04) is 已过期: official 1 WEEK plan created 2026-11-20 12:47:14 is EXPIRED in the 20261124 snapshot; not on the UID blacklist. Do not recast it as 空白. The previous 110 blank remain blank. Existing paths have no status migration (gone=0, migr=0). 生效中/收单 unchanged at 3641/344; 已过期 377. 半年包存量 93. MMC refresh still paused; plans/blacklist still 20261124. Official 11-30 payin is not on the admin bill-files page (暂无数据) — do not invent that day."
+    "new_status": {
+      "空白": 29,
+      "生效中": 24,
+      "已过期": 1
+    },
+    "new_tier_vip": {
+      "19.9|VIP_WEEK": 37,
+      "14.9|VIP_WEEK_199_RETENTION": 16,
+      "99.9半年|VIP_YEAR": 1
+    }
   },
   "files": [
     {
       "name": "index.html",
-      "bytes": 2454597,
-      "sha256": "1c6e884247fa017f247d39ec05716528087e04a64c1fbcdf5687069c322c8a78"
+      "bytes": 2581383,
+      "sha256": "83ed25fab73d0d33ad73d8cee880883d22c5c5d741cbe19ff8f256a3f356477a"
     },
     {
       "name": "payback.html",
-      "bytes": 15120,
-      "sha256": "1fde867bf5a30999d310416e8606db153afab1c06d62bce2369534c4f7003324"
+      "bytes": 15121,
+      "sha256": "6bb26e42f82169a6e112b41aaba26f6c2f745219e071690e9925b1c75013e272"
     },
     {
       "name": "finance.html",
-      "bytes": 10786,
-      "sha256": "0a4ab4431e6206b81ebc50e4d000543a3752b4c4eaa0a04542c601ed56af7ae3"
+      "bytes": 10790,
+      "sha256": "3352bc5cb2186b8cd8d99eb87031bd2acfd16e341b504a0cb6f8742ba66fe6d3"
     },
     {
       "name": "customers.html",
-      "bytes": 35599,
-      "sha256": "450f5b517deaf58417c4f18fdb643ab29c93f92d713798c3b4d6a6f9bd66b3d6"
+      "bytes": 35719,
+      "sha256": "e44c964d30ca159dc20a1ff7202e454f8ff50050fe50c43e61b7f4eb5951face"
     },
     {
       "name": "stock_customers.json",
-      "bytes": 2890502,
-      "sha256": "28df4aff6768f9ae3925221c9232a96fbb5603fe595c2b319f165f760ab1e4e8"
+      "bytes": 2946325,
+      "sha256": "6608c291ee86642f0671041348b661528c234ca94f36b78a3533c960b0d26cc8"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 871519,
-      "sha256": "b665d95fa6c49dc39e84c7390aff434e2533d94b2b34e38a641c5406eaec5fbc"
+      "bytes": 889711,
+      "sha256": "f67f0c01a643073d013d52ae921ecf11b7e26ecb929d2f8241758bcd70966628"
     },
     {
       "name": "stock_customers_meta.json",
-      "bytes": 10703,
-      "sha256": "15d5f4ecfe235adcedab975e2806ad86045d19d10e546b633f0c7b5ae45438d4"
+      "bytes": 10702,
+      "sha256": "357dc966077aafa01168c79f5ad1412166ac3b489446cd152164f50ca809466c"
     },
     {
       "name": "refund_by_tier_embed.json",
@@ -91,18 +100,18 @@
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 1908491,
-      "sha256": "8578a64e0c0065086f60abc6f30c532ad262407e1edfa75a8958b7e418fac588"
+      "bytes": 2032947,
+      "sha256": "56f2f601bd6133782f7633a8ea4877398de0c4646fe1f8b96239c6b202750986"
     },
     {
       "name": "ops_spend_embed.json",
-      "bytes": 53324,
-      "sha256": "95196d547659e889c70853a459a45db99ea3e8963eb949f67de3ab6e8d80bf2d"
+      "bytes": 56880,
+      "sha256": "1fd6175b855a3964b850cd11d612b029f447507e4d6ae08b2057499b99a9acf7"
     },
     {
       "name": "card_blacklist.json",
-      "bytes": 4758,
-      "sha256": "fe3b1b0709c70612367aa18b0edf7f2e41225c9cfffc513e4d402a9bd6648350"
+      "bytes": 5027,
+      "sha256": "02964ab50456eadf65708161d7fa88e814501c025884480f3b44d24a033f3701"
     },
     {
       "name": "README.md",
