@@ -54,8 +54,8 @@
 <nav class="site-nav" aria-label="站点导航"><span class="brand">订阅数据看板</span><a href="index.html">续订看板</a><a href="payback.html" class="active">回本分析</a><a href="finance.html">财务模型</a><a href="customers.html">存量客户</a></nav>
 
   <h1>订阅回本分析（可分享）</h1>
-  <p class="subtitle">数据截止 2026-12-10（Asia/Shanghai）· 平台「首购」标识 · CAC = $160</p>
-  <p class="subtitle" style="margin-top:-12px">续订看板 cohort 口径=平台全量订单 <strong>2026-06-05 ~ 2026-12-10</strong>；续订=<strong>同套餐链第2～N笔连续→39.9</strong>。财务模型 / take 校准窗=<strong>2026-06-05 ~ 2026-12-08</strong>。主推荐 take=<strong>0.853</strong>（含拒付/预警）。档位含 14.9/29.9。</p>
+  <p class="subtitle">数据截止 2026-12-11（Asia/Shanghai）· 平台「首购」标识 · CAC = $160</p>
+  <p class="subtitle" style="margin-top:-12px">续订看板 cohort 口径=平台全量订单 <strong>2026-06-05 ~ 2026-12-11</strong>；续订=<strong>同套餐链第2～N笔连续→39.9</strong>。财务模型 / take 校准窗=<strong>2026-06-05 ~ 2026-12-08</strong>。主推荐 take=<strong>0.853</strong>（含拒付/预警）。档位含 14.9/29.9。</p>
 
   <h2>1. 核心结论（一眼看）</h2>
   <div class="kpi-row">
@@ -68,8 +68,8 @@
       <div class="l">已回本路径中位天数<br/>（约第 6 笔成功付款）</div>
     </div>
     <div class="kpi">
-      <div class="v">$102–$207</div>
-      <div class="l">队列人均期末净收<br/>（周订 $109.34 · 19.9 $116.18 · 39.9 $207.10）</div>
+      <div class="v">$102–$208</div>
+      <div class="l">队列人均期末净收<br/>（周订 $109.61 · 19.9 $116.46 · 39.9 $207.83）</div>
     </div>
     <div class="kpi">
       <div class="v">0.853</div>
@@ -91,7 +91,7 @@
       <li><strong>敏感性</strong>：若不扣拒付/预警，take ≈ <strong>0.897</strong>（仅手续费+退款）</li>
       <li><strong>首购/路径定义</strong>：平台已支付。粒度混合 — <b>订阅</b>=UID+VIP套餐编码（与存量一致）；<b>周价单次/收单 · 99.9单次</b>=一笔一路径（独立收单，含平台误标「续费」）。同一 UID 周订+周价单次各开路径，不「一人只取最早」</li>
       <li><strong>续订价</strong>：观察期内周订续费多为 $39.9</li>
-      <li><strong>数据 as_of</strong>：2026-12-10（订单全量导出；对账费率来自校准窗 <strong>2026-06-05 ~ 2026-12-08</strong>，take <strong>0.853</strong> / 0.897）</li>
+      <li><strong>数据 as_of</strong>：2026-12-11（订单全量导出；对账费率来自校准窗 <strong>2026-06-05 ~ 2026-12-08</strong>，take <strong>0.853</strong> / 0.897）</li>
     </ul>
   </div>
 
@@ -127,17 +127,17 @@
       </tr>
     </thead>
     <tbody class="num">
-<tr><td>9.9</td><td>498</td><td>20.7%</td><td>35</td><td>6</td><td>$101.80</td><td>$129.07</td></tr>
-<tr><td>14.9</td><td>416</td><td>4.6%</td><td>34</td><td>6</td><td>$42.16</td><td>$126.03</td></tr>
-<tr><td><strong>19.9（主力）</strong></td><td>3,297</td><td><strong>23.4%</strong></td><td>35</td><td>6</td><td>$116.18</td><td>$112.00</td></tr>
+<tr><td>9.9</td><td>498</td><td>20.7%</td><td>35</td><td>6</td><td>$101.87</td><td>$129.07</td></tr>
+<tr><td>14.9</td><td>418</td><td>4.8%</td><td>34</td><td>6</td><td>$42.67</td><td>$125.91</td></tr>
+<tr><td><strong>19.9（主力）</strong></td><td>3,304</td><td><strong>23.4%</strong></td><td>35</td><td>6</td><td>$116.46</td><td>$111.79</td></tr>
 <tr><td>29.9</td><td>2</td><td>50.0%</td><td>28</td><td>5</td><td>$93.57</td><td>$134.50</td></tr>
-<tr><td>39.9</td><td>94</td><td>50.0%</td><td>27</td><td>5</td><td>$207.10</td><td>$99.17</td></tr>
-<tr><td>周订混合</td><td>4,307</td><td>21.8%</td><td>35</td><td>6</td><td>$109.34</td><td>$115.48</td></tr>
+<tr><td>39.9</td><td>94</td><td>50.0%</td><td>27</td><td>5</td><td>$207.83</td><td>$99.17</td></tr>
+<tr><td>周订混合</td><td>4,316</td><td>21.8%</td><td>35</td><td>6</td><td>$109.61</td><td>$115.31</td></tr>
 <tr><td>周价单次/收单</td><td>97</td><td>0.0%</td><td>—</td><td>—</td><td>$16.88</td><td>$143.12</td></tr>
 <tr><td>99.9 单次</td><td>249</td><td>0.0%</td><td>—</td><td>—</td><td>$85.21</td><td>$74.79</td></tr>
-<tr><td>99.9 半年包</td><td>100</td><td>0.0%</td><td>—</td><td>—</td><td>$85.21</td><td>$74.79</td></tr>
-<tr><td>99.9合计（单次+半年）</td><td>349</td><td>0.0%</td><td>—</td><td>—</td><td>$85.21</td><td>$74.79</td></tr>
-<tr><td>全体（含单次/半年包）</td><td>4,753</td><td>19.8%</td><td>35</td><td>6</td><td>$105.68</td><td>$112.46</td></tr>
+<tr><td>99.9 半年包</td><td>101</td><td>0.0%</td><td>—</td><td>—</td><td>$85.21</td><td>$74.79</td></tr>
+<tr><td>99.9合计（单次+半年）</td><td>350</td><td>0.0%</td><td>—</td><td>—</td><td>$85.21</td><td>$74.79</td></tr>
+<tr><td>全体（含单次/半年包）</td><td>4,763</td><td>19.8%</td><td>35</td><td>6</td><td>$105.93</td><td>$112.30</td></tr>
     </tbody>
   </table>
   </div>
@@ -156,10 +156,10 @@
       </tr>
     </thead>
     <tbody class="num">
-<tr><td>9.9</td><td>$101.80</td><td>$111.23</td><td class="neg">$-9.43</td><td>未回本（渐近≈$118）</td></tr>
-<tr><td>19.9</td><td>$116.18</td><td>$157.25</td><td class="neg">$-41.07</td><td>未回本（渐近≈$143）</td></tr>
-<tr><td>39.9</td><td>$207.10</td><td>$292.74</td><td class="neg">$-85.64</td><td>观察期第8期 / D+49</td></tr>
-<tr><td>周订混合</td><td>$109.34</td><td>$145.39</td><td class="neg">$-36.05</td><td>未回本（渐近≈$134）</td></tr>
+<tr><td>9.9</td><td>$101.87</td><td>$110.00</td><td class="neg">$-8.13</td><td>未回本（渐近≈$118）</td></tr>
+<tr><td>19.9</td><td>$116.46</td><td>$156.77</td><td class="neg">$-40.31</td><td>未回本（渐近≈$143）</td></tr>
+<tr><td>39.9</td><td>$207.83</td><td>$296.13</td><td class="neg">$-88.30</td><td>观察期第8期 / D+49</td></tr>
+<tr><td>周订混合</td><td>$109.61</td><td>$144.93</td><td class="neg">$-35.32</td><td>未回本（渐近≈$134）</td></tr>
 
 
     </tbody>
@@ -177,17 +177,17 @@
       <tr><th>产品</th><th>回本%</th><th>已回本中位天</th><th>人均期末净收</th><th>未回本人均缺口</th></tr>
     </thead>
     <tbody class="num">
-<tr><td>9.9</td><td>20.7%</td><td>35</td><td>$107.05</td><td>$127.47</td></tr>
-<tr><td>14.9</td><td>4.6%</td><td>34</td><td>$44.34</td><td>$124.27</td></tr>
-<tr><td>19.9</td><td>27.8%</td><td>28</td><td>$122.17</td><td>$116.39</td></tr>
+<tr><td>9.9</td><td>20.7%</td><td>35</td><td>$107.12</td><td>$127.47</td></tr>
+<tr><td>14.9</td><td>4.8%</td><td>34</td><td>$44.88</td><td>$124.15</td></tr>
+<tr><td>19.9</td><td>27.8%</td><td>28</td><td>$122.47</td><td>$116.15</td></tr>
 <tr><td>29.9</td><td>50.0%</td><td>28</td><td>$98.40</td><td>$133.18</td></tr>
-<tr><td>39.9</td><td>50.0%</td><td>27</td><td>$217.79</td><td>$96.03</td></tr>
-<tr><td>周订混合</td><td>25.3%</td><td>28</td><td>$114.98</td><td>$118.43</td></tr>
+<tr><td>39.9</td><td>50.0%</td><td>27</td><td>$218.55</td><td>$96.03</td></tr>
+<tr><td>周订混合</td><td>25.3%</td><td>28</td><td>$115.26</td><td>$118.23</td></tr>
 <tr><td>周价单次/收单</td><td>0.0%</td><td>—</td><td>$17.76</td><td>$142.24</td></tr>
 <tr><td>99.9 单次</td><td>0.0%</td><td>—</td><td>$89.61</td><td>$70.39</td></tr>
 <tr><td>99.9 半年包</td><td>0.0%</td><td>—</td><td>$89.61</td><td>$70.39</td></tr>
 <tr><td>99.9合计（单次+半年）</td><td>0.0%</td><td>—</td><td>$89.61</td><td>$70.39</td></tr>
-<tr><td>全体（含单次/半年包）</td><td>22.9%</td><td>28</td><td>$111.13</td><td>$114.49</td></tr>
+<tr><td>全体（含单次/半年包）</td><td>22.9%</td><td>28</td><td>$111.39</td><td>$114.31</td></tr>
     </tbody>
   </table>
   </div>
@@ -207,12 +207,12 @@
   <h2>8. 一句话给业务</h2>
   <div class="callout">
     在 CAC $160、take <strong>0.853</strong>（手续费+退款+拒付/预警）下：周订混合约 <strong>21.8%</strong> 路径能在观察期内回本（已回本中位约 <strong>35 天 / 第 6 笔</strong>）；
-    队列人均净收仍约 <strong>$101.80–$207.10</strong>（19.9 <strong>$116.18</strong> · 39.9 <strong>$207.10</strong> · 周订混合 <strong>$109.34</strong>），低于获客成本。评估投流请以<strong>实际路径人均 LTV @0.853</strong>为主，勿把「期望曲线第 N 期回本」理解成全体用户都能回本。<br/>
+    队列人均净收仍约 <strong>$101.87–$207.83</strong>（19.9 <strong>$116.46</strong> · 39.9 <strong>$207.83</strong> · 周订混合 <strong>$109.61</strong>），低于获客成本。评估投流请以<strong>实际路径人均 LTV @0.853</strong>为主，勿把「期望曲线第 N 期回本」理解成全体用户都能回本。<br/>
     <strong style="color:var(--warn)">周价单次/收单</strong>（VIP 含 ONETIME 或摘要含「充值」，首购 n=97）已从周订混合/周续订剥离，不进续费锚点；见续订看板「单次/半年包/周价单次」页。
   </div>
 
   <div class="footer">
-    生成时间：2026-12-11 01:37 Asia/Shanghai · 内部分享稿 · 数字来自平台订单 + PayerMax 对账财务模型<br/>
+    生成时间：2026-12-11 10:28 Asia/Shanghai · 内部分享稿 · 数字来自平台订单 + PayerMax 对账财务模型<br/>
     详细过程与用户级明细见同目录 <code>payback_actual_path.md</code> / <code>payback_cac160.md</code>
   </div>
 
