@@ -36,60 +36,60 @@ a{color:#3b82f6}
 <nav class="site-nav" aria-label="站点导航"><span class="brand">订阅数据看板</span><a href="index.html">续订看板</a><a href="payback.html">回本分析</a><a href="finance.html" class="active">财务模型</a><a href="customers.html">存量客户</a></nav>
 <p><a class="cta" href="customers.html">打开存量客户看板 →</a></p>
 <h1>投流财务模型 · 全量平台订单</h1>
-<p class="note">数据范围 <b>2026-05-20 ~ 2026-12-10</b>（Asia/Shanghai）· 已支付 <b>16,592</b> 笔 · 来源平台订单全量<br/>
-通道手续费/退款/拒付明细账单窗 <b>2026-06-05 ~ 2026-12-08</b>（187 天，已并入用户提供对账包）；全量净额 = 平台 GMV × 账单窗实测 take（见下校准框）。<span class="tag">按账单窗实测 take 外推</span></p>
+<p class="note">数据范围 <b>2026-05-20 ~ 2026-12-11</b>（Asia/Shanghai）· 已支付 <b>16,691</b> 笔 · 来源平台订单全量<br/>
+通道手续费/退款/拒付明细账单窗 <b>2026-06-05 ~ 2026-12-10</b>（188 天，已并入用户提供对账包）；全量净额 = 平台 GMV × 账单窗实测 take（见下校准框）。<span class="tag">按账单窗实测 take 外推</span></p>
 
 <div class="kpi">
-<div><span>Gross GMV（全量）</span><b>$589,007</b></div>
-<div><span>估算 Final Net @0.853</span><b>$502,423</b><span>全成本 take</span></div>
-<div><span>估算 Net @0.897</span><b>$528,339</b><span>手续费+退款</span></div>
-<div><span>估算 Fee 4.81%</span><b>$28,309</b></div>
-<div><span>估算 Refund 5.47%</span><b>$32,197</b></div>
-<div><span>估算 CB/Alert 4.41%</span><b>$25,977</b></div>
+<div><span>Gross GMV（全量）</span><b>$592,807</b></div>
+<div><span>估算 Final Net @0.852</span><b>$505,072</b><span>全成本 take</span></div>
+<div><span>估算 Net @0.897</span><b>$531,748</b><span>手续费+退款</span></div>
+<div><span>估算 Fee 4.80%</span><b>$28,475</b></div>
+<div><span>估算 Refund 5.49%</span><b>$32,557</b></div>
+<div><span>估算 CB/Alert 4.44%</span><b>$26,296</b></div>
 </div>
 <p class="warn">⚠ 上表费/退/拒付与 Final Net 均为外推估算（窗口外日期）；窗口内可用下方实测瀑布。不可替代对账文件。</p>
 
 <div class="box">
 <h3>账单窗实测（校准源）</h3>
-<p class="note">PayerMax × 平台 · 2026-06-05 ~ 2026-12-08（187 天）· 匹配率 100.0% · GMV 差 -39.80 · 含用户对账包 + 本地日 zip 至 2026-12-08</p>
+<p class="note">PayerMax × 平台 · 2026-06-05 ~ 2026-12-10（188 天）· 匹配率 100.0% · GMV 差 -4193.80 · 含用户对账包 + 本地日 zip 至 2026-12-10</p>
 <table>
 <tr><th>步骤</th><th>USD</th><th>占 GMV</th></tr>
-<tr><td>Gross</td><td>581,002.73</td><td>100%</td></tr>
-<tr><td>− Fee</td><td>27,924.16</td><td>4.81%</td></tr>
-<tr><td>− 退款额</td><td>31,759.30</td><td>5.47%</td></tr>
-<tr><td>− 拒付/预警净成本</td><td>25,623.90</td><td>4.41%</td></tr>
-<tr><td><b>Final Net</b></td><td><b>495,438.27</b></td><td><b>85.3%</b></td></tr>
+<tr><td>Gross</td><td>585,550.23</td><td>100%</td></tr>
+<tr><td>− Fee</td><td>28,126.98</td><td>4.80%</td></tr>
+<tr><td>− 退款额</td><td>32,158.30</td><td>5.49%</td></tr>
+<tr><td>− 拒付/预警净成本</td><td>25,973.70</td><td>4.44%</td></tr>
+<tr><td><b>Final Net</b></td><td><b>499,031.15</b></td><td><b>85.2%</b></td></tr>
 </table>
-<p class="note">推荐 take：手续费+退款 <b>0.897</b> · 含拒付/预警 <b>0.853</b>（本窗实测 fee+refund≈0.897 · 全成本≈0.853）。</p>
+<p class="note">推荐 take：手续费+退款 <b>0.897</b> · 含拒付/预警 <b>0.852</b>（本窗实测 fee+refund≈0.897 · 全成本≈0.852）。</p>
 </div>
 
 <h2>分档明细（全量已支付）</h2>
 <table>
 <tr><th>档</th><th>笔数</th><th>GMV</th><th>首购笔</th><th>续费笔</th><th>备注</th></tr>
-<tr><td>$9.9</td><td>498</td><td>4,930.20</td><td>498</td><td>0</td><td>全为首购</td></tr><tr><td>$14.9</td><td>416</td><td>6,198.40</td><td>416</td><td>0</td><td>全为首购</td></tr><tr><td>$19.9</td><td>3,311</td><td>65,888.90</td><td>3,297</td><td>14</td><td>首购 3297 · 续费 14</td></tr><tr><td>$29.9</td><td>2</td><td>59.80</td><td>2</td><td>0</td><td>全为首购</td></tr><tr><td>$39.9</td><td>11,908</td><td>475,129.20</td><td>94</td><td>11,814</td><td>首购 94 · 续费 11814</td></tr><tr><td>周价单次</td><td>97</td><td>1,920.30</td><td>97</td><td>0</td><td>全为首购</td></tr><tr><td>$99.9单次</td><td>249</td><td>24,875.10</td><td>249</td><td>0</td><td>全为首购</td></tr><tr><td>$99.9半年包</td><td>100</td><td>9,990.00</td><td>100</td><td>0</td><td>全为首购</td></tr>
+<tr><td>$9.9</td><td>498</td><td>4,930.20</td><td>498</td><td>0</td><td>全为首购</td></tr><tr><td>$14.9</td><td>418</td><td>6,228.20</td><td>418</td><td>0</td><td>全为首购</td></tr><tr><td>$19.9</td><td>3,319</td><td>66,048.10</td><td>3,305</td><td>14</td><td>首购 3305 · 续费 14</td></tr><tr><td>$29.9</td><td>2</td><td>59.80</td><td>2</td><td>0</td><td>全为首购</td></tr><tr><td>$39.9</td><td>11,996</td><td>478,640.40</td><td>94</td><td>11,902</td><td>首购 94 · 续费 11902</td></tr><tr><td>周价单次</td><td>97</td><td>1,920.30</td><td>97</td><td>0</td><td>全为首购</td></tr><tr><td>$99.9单次</td><td>249</td><td>24,875.10</td><td>249</td><td>0</td><td>全为首购</td></tr><tr><td>$99.9半年包</td><td>101</td><td>10,089.90</td><td>101</td><td>0</td><td>全为首购</td></tr>
 </table>
 <p class="note">其他（含 $1.99 等，不进产品分档）11 笔 · $14.93；$14.9 / $14.99 按实际金额分档；$1.99 不进产品分档。<b>$99.9</b> 按订单「订阅周期」拆：YEAR=单次 / MONTH=半年包（对齐 PayerMax 6 MONTH VIP）；单次含误标续费一律计单次。<b>周价单次</b>：VIP含ONETIME或摘要含「充值」，已从周档剥离；平台误标「续费」的充值并入单次笔（续费=0）。</p>
 
 <h2>首购档单位经济（全量观察）</h2>
 <p class="note">粒度：<b>订阅路径 = UID + VIP套餐编码</b>（与存量同行）；<b>周价单次/收单 · $99.9单次 = 一笔一路径</b>（独立收单，路径数=笔数）。同一 UID 周订+周价单次各开路径。订阅路径 GMV = 同 VIP 自首购起已支付合计；单次路径 GMV = 该笔金额。人均净 ≈ 路径人均 GMV × take。CAC = $160。<b>非</b>「一人只取最早首购」。</p>
 <table>
-<tr><th>首购档</th><th>路径</th><th>成功笔</th><th>路径人均GMV</th><th>路径人均净@0.897</th><th>路径人均净@0.853</th><th>距CAC$160（@0.853）</th></tr>
-<tr><td>$9.9</td><td>498</td><td>1,864</td><td>119.34</td><td>107.05</td><td>101.80</td><td>58.20</td></tr><tr><td>$14.9</td><td>416</td><td>776</td><td>49.43</td><td>44.34</td><td>42.16</td><td>117.84</td></tr><tr><td>$19.9</td><td>3,297</td><td>12,914</td><td>136.20</td><td>122.17</td><td>116.18</td><td>43.82</td></tr><tr><td>$29.9</td><td>2</td><td>6</td><td>109.70</td><td>98.40</td><td>93.57</td><td>66.43</td></tr><tr><td>$39.9</td><td>94</td><td>572</td><td>242.80</td><td>217.79</td><td>207.11</td><td>-47.11</td></tr><tr><td>周价单次</td><td>97</td><td>97</td><td>19.80</td><td>17.76</td><td>16.89</td><td>143.11</td></tr><tr><td>$99.9单次</td><td>249</td><td>249</td><td>99.90</td><td>89.61</td><td>85.21</td><td>74.79</td></tr><tr><td>$99.9半年包</td><td>100</td><td>100</td><td>99.90</td><td>89.61</td><td>85.21</td><td>74.79</td></tr>
+<tr><th>首购档</th><th>路径</th><th>成功笔</th><th>路径人均GMV</th><th>路径人均净@0.897</th><th>路径人均净@0.852</th><th>距CAC$160（@0.852）</th></tr>
+<tr><td>$9.9</td><td>498</td><td>1,867</td><td>119.58</td><td>107.26</td><td>101.88</td><td>58.12</td></tr><tr><td>$14.9</td><td>418</td><td>789</td><td>50.31</td><td>45.13</td><td>42.86</td><td>117.14</td></tr><tr><td>$19.9</td><td>3,305</td><td>12,994</td><td>136.79</td><td>122.70</td><td>116.55</td><td>43.45</td></tr><tr><td>$29.9</td><td>2</td><td>6</td><td>109.70</td><td>98.40</td><td>93.46</td><td>66.54</td></tr><tr><td>$39.9</td><td>94</td><td>574</td><td>243.64</td><td>218.55</td><td>207.58</td><td>-47.58</td></tr><tr><td>周价单次</td><td>97</td><td>97</td><td>19.80</td><td>17.76</td><td>16.87</td><td>143.13</td></tr><tr><td>$99.9单次</td><td>249</td><td>249</td><td>99.90</td><td>89.61</td><td>85.11</td><td>74.89</td></tr><tr><td>$99.9半年包</td><td>101</td><td>101</td><td>99.90</td><td>89.61</td><td>85.11</td><td>74.89</td></tr>
 </table>
 <p class="note">$29.9 已纳入；$1.99 首购不进本表；$99.9 已拆单次/半年包（单次一笔一路径；半年包仍 UID+VIP）；周价单次/收单单独成档且一笔一路径，不进周档单位经济。<b>分档明细按笔；单位经济按路径。</b>观察期内除 $39.9（路径人均净已超 CAC）外，其余档路径人均净均未到 CAC$160。</p>
 
 <h2>近 14 日平台 P&amp;L</h2>
-<p class="note">按支付日 · 账单窗内日期用 PayerMax 实测；窗外仍按费率外推 · <span class="tag">混用</span>；2026-12-09、2026-12-10 暂无官方账单，表中为估算，未纳入官方窗</p>
+<p class="note">按支付日 · 账单窗内日期用 PayerMax 实测；窗外仍按费率外推 · <span class="tag">混用</span>；2026-12-09、2026-12-11 暂无官方账单，表中为估算，未纳入官方窗</p>
 <table>
 <tr><th>日期</th><th>成功笔</th><th>GMV</th><th>Fee</th><th>退款</th><th>拒付</th><th>Final Net</th></tr>
-<tr><td>2026-11-27 <span class="tag">账单实测</span></td><td>139</td><td>5,166.10</td><td>247.89</td><td>299.20</td><td>299.90</td><td>4,316.71</td></tr><tr><td>2026-11-28 <span class="tag">账单实测</span></td><td>129</td><td>4,552.10</td><td>219.76</td><td>673.20</td><td>400.00</td><td>3,253.74</td></tr><tr><td>2026-11-29 <span class="tag">账单实测</span></td><td>98</td><td>3,695.20</td><td>177.01</td><td>79.80</td><td>120.00</td><td>3,317.79</td></tr><tr><td>2026-11-30 <span class="tag">账单实测</span></td><td>95</td><td>3,510.50</td><td>168.57</td><td>0.00</td><td>25.00</td><td>3,316.93</td></tr><tr><td>2026-12-01 <span class="tag">账单实测</span></td><td>113</td><td>4,133.70</td><td>194.17</td><td>593.40</td><td>390.00</td><td>2,951.33</td></tr><tr><td>2026-12-02 <span class="tag">账单实测</span></td><td>125</td><td>4,332.50</td><td>194.40</td><td>199.50</td><td>424.40</td><td>3,512.70</td></tr><tr><td>2026-12-03 <span class="tag">账单实测</span></td><td>125</td><td>4,562.50</td><td>203.40</td><td>478.80</td><td>300.00</td><td>3,576.70</td></tr><tr><td>2026-12-04 <span class="tag">账单实测</span></td><td>122</td><td>4,137.80</td><td>186.20</td><td>359.10</td><td>205.00</td><td>3,384.80</td></tr><tr><td>2026-12-05 <span class="tag">账单实测</span></td><td>123</td><td>4,297.70</td><td>192.64</td><td>54.80</td><td>50.00</td><td>3,999.66</td></tr><tr><td>2026-12-06 <span class="tag">账单实测</span></td><td>99</td><td>3,695.10</td><td>164.26</td><td>0.00</td><td>50.00</td><td>3,480.84</td></tr><tr><td>2026-12-07 <span class="tag">账单实测</span></td><td>107</td><td>3,599.30</td><td>162.14</td><td>79.80</td><td>145.00</td><td>3,211.76</td></tr><tr><td>2026-12-08 <span class="tag">账单实测</span></td><td>122</td><td>4,367.80</td><td>195.20</td><td>947.40</td><td>640.00</td><td>2,577.40</td></tr><tr><td>2026-12-09 <span class="tag">估算</span></td><td>110</td><td>4,154.00</td><td>199.65</td><td>227.07</td><td>183.20</td><td>3,543.36</td></tr><tr><td>2026-12-10 <span class="tag">估算</span></td><td>103</td><td>3,729.70</td><td>179.26</td><td>203.88</td><td>164.49</td><td>3,181.43</td></tr>
+<tr><td>2026-11-28 <span class="tag">账单实测</span></td><td>129</td><td>4,552.10</td><td>219.76</td><td>673.20</td><td>400.00</td><td>3,253.74</td></tr><tr><td>2026-11-29 <span class="tag">账单实测</span></td><td>98</td><td>3,695.20</td><td>177.01</td><td>79.80</td><td>120.00</td><td>3,317.79</td></tr><tr><td>2026-11-30 <span class="tag">账单实测</span></td><td>95</td><td>3,510.50</td><td>168.57</td><td>0.00</td><td>25.00</td><td>3,316.93</td></tr><tr><td>2026-12-01 <span class="tag">账单实测</span></td><td>113</td><td>4,133.70</td><td>194.17</td><td>593.40</td><td>390.00</td><td>2,951.33</td></tr><tr><td>2026-12-02 <span class="tag">账单实测</span></td><td>125</td><td>4,332.50</td><td>194.40</td><td>199.50</td><td>424.40</td><td>3,512.70</td></tr><tr><td>2026-12-03 <span class="tag">账单实测</span></td><td>125</td><td>4,562.50</td><td>203.40</td><td>478.80</td><td>300.00</td><td>3,576.70</td></tr><tr><td>2026-12-04 <span class="tag">账单实测</span></td><td>122</td><td>4,137.80</td><td>186.20</td><td>359.10</td><td>205.00</td><td>3,384.80</td></tr><tr><td>2026-12-05 <span class="tag">账单实测</span></td><td>123</td><td>4,297.70</td><td>192.64</td><td>54.80</td><td>50.00</td><td>3,999.66</td></tr><tr><td>2026-12-06 <span class="tag">账单实测</span></td><td>99</td><td>3,695.10</td><td>164.26</td><td>0.00</td><td>50.00</td><td>3,480.84</td></tr><tr><td>2026-12-07 <span class="tag">账单实测</span></td><td>107</td><td>3,599.30</td><td>162.14</td><td>79.80</td><td>145.00</td><td>3,211.76</td></tr><tr><td>2026-12-08 <span class="tag">账单实测</span></td><td>122</td><td>4,367.80</td><td>195.20</td><td>947.40</td><td>640.00</td><td>2,577.40</td></tr><tr><td>2026-12-09 <span class="tag">估算</span></td><td>110</td><td>4,154.00</td><td>199.54</td><td>228.14</td><td>184.26</td><td>3,539.21</td></tr><tr><td>2026-12-10 <span class="tag">账单实测</span></td><td>125</td><td>4,547.50</td><td>202.82</td><td>399.00</td><td>349.80</td><td>3,592.88</td></tr><tr><td>2026-12-11 <span class="tag">估算</span></td><td>77</td><td>2,982.30</td><td>143.25</td><td>163.79</td><td>132.29</td><td>2,540.92</td></tr>
 </table>
 
 <h2>推荐 take-rate</h2>
 <table>
 <tr><th>场景</th><th>take</th><th>说明</th></tr>
-<tr><td>手续费+退款</td><td>0.897</td><td>1 − 4.81% − 5.47% ≈ 0.897；取整为 0.897</td></tr>
-<tr><td>含拒付/预警</td><td>0.853</td><td>账单窗实测 final_net/GMV（本窗 0.853，取整为 0.853）</td></tr>
+<tr><td>手续费+退款</td><td>0.897</td><td>1 − 4.80% − 5.49% ≈ 0.897；取整为 0.897</td></tr>
+<tr><td>含拒付/预警</td><td>0.852</td><td>账单窗实测 final_net/GMV（本窗 0.852，取整为 0.852）</td></tr>
 </table>
-<p class="note">本页静态摘要 · 生成 2026-12-11 01:37 Asia/Shanghai · 对账 join 账单窗 2026-06-05 ~ 2026-12-08；全量页用校准 take 0.897/0.853 外推。</p>
+<p class="note">本页静态摘要 · 生成 2026-12-11 18:30 Asia/Shanghai · 对账 join 账单窗 2026-06-05 ~ 2026-12-10；全量页用校准 take 0.897/0.852 外推。</p>
 </div></body></html>
