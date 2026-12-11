@@ -1,8 +1,9 @@
 {
-  "package": "dashboard_overnight_2026-12-10",
-  "sc_v": "20261211-bill20261210",
-  "generated_at_stock": "2026-12-11T18:30:46.567090+08:00",
-  "generated_at_pack": "2026-12-11T18:31:55.739897+08:00",
+  "package": "dashboard_stock_mmc_20261211_plans_blacklist",
+  "sc_v": "20261211-bill20261210 (unchanged; customers.html not modified)",
+  "generated_at_stock": "2026-12-11T18:48:05.150108+08:00",
+  "generated_at_pack": "2026-12-11T18:48:52.774719+08:00",
+  "base": "live main 039d6ab (bill thru 2026-12-10, gap 2026-12-09)",
   "invariants": {
     "n_customers": 4756,
     "n_unique_uids": 4673,
@@ -11,19 +12,32 @@
     "sum_refund": 32158.3,
     "bill_day_max": 20261210,
     "as_of_end": "2026-12-10 23:59:59",
-    "blacklist_paths": 399,
-    "blacklist_uids": 394,
-    "card_blacklist_n": 18,
+    "blacklist_paths": 426,
+    "blacklist_no_paths": 4330,
+    "blacklist_uids": 421,
+    "card_blacklist_n": 21,
     "gap_bill_days": [
       "2026-12-09"
     ]
   },
   "status_counts": {
-    "空白": 205,
+    "生效中": 4039,
     "收单": 344,
-    "已过期": 382,
-    "生效中": 3825
+    "已过期": 371,
+    "空白": 2
   },
+  "sources": {
+    "plans": "subscription_plans_20261211.xlsx (12072 rows = 11752 new + 320 retained early from 20261202; Created 2026-06-05 19:18:03 ~ 2026-12-11 04:06:08)",
+    "userid_blacklist": "userid_blacklist_20261211.xlsx (421)",
+    "card_blacklist": "card_blacklist_20261211.xlsx (21)"
+  },
+  "changed_files": [
+    "stock_customers.json",
+    "stock_customers.csv",
+    "stock_customers_meta.json",
+    "card_blacklist.json",
+    "FILE_MANIFEST.json"
+  ],
   "recommended_take": {
     "fee_refund": 0.897,
     "full_cost": 0.852
@@ -51,18 +65,18 @@
     },
     {
       "name": "stock_customers.json",
-      "bytes": 3063074,
-      "sha256": "b0b73dde0cf3ae7cab36ea78158ab4aae89e1bfb8549e32e5ad77562f9121991"
+      "bytes": 3066286,
+      "sha256": "567c129a896e679860fe2b7ab3d548a3ba5b2e6d21f977e44ece327cf88e6b32"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 928649,
-      "sha256": "03351807f99ecb038c7b7eac24a7aed3db2f1602609a547e7ee151b06e96fa5c"
+      "bytes": 926629,
+      "sha256": "a0e22a4a81f783c982dd11d68b901d649545040eac15cab485bfb4a96ea184bd"
     },
     {
       "name": "stock_customers_meta.json",
-      "bytes": 10845,
-      "sha256": "071109ccc21afd72d21554dcbb0f50949aec7deafd459010b72161d07c3c860e"
+      "bytes": 11325,
+      "sha256": "66a2484b1541bfc156b931acc41015be1b3ffc1cbb337428430534c35d2a4df2"
     },
     {
       "name": "refund_by_tier_embed.json",
@@ -86,8 +100,8 @@
     },
     {
       "name": "card_blacklist.json",
-      "bytes": 5027,
-      "sha256": "02964ab50456eadf65708161d7fa88e814501c025884480f3b44d24a033f3701"
+      "bytes": 5837,
+      "sha256": "66711ab27e8a859196ffed9ca4d41d69e00d0ea47471c12bbb30a4adaaf7a247"
     },
     {
       "name": "README.md",
@@ -103,11 +117,6 @@
       "name": "RULES_CANONICAL.md",
       "bytes": 4551,
       "sha256": "1a14cd561910af0239d18e72bb56ca9a4d97928d6bb48ec76740acaada5b2355"
-    },
-    {
-      "name": "FILE_MANIFEST.json",
-      "bytes": 3208,
-      "sha256": "4ef519f26e21ef6289e9ca911a993990e68c3471f7353edeedb88a39d60e0745"
     }
   ]
 }

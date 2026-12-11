@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-12-02T17:33:36.539727+08:00",
-  "n": 18,
-  "source": "card_blacklist_20261202.xlsx",
-  "as_of": "2026-12-02T00:00:00+08:00",
+  "generated_at": "2026-12-11T18:48:39.763527+08:00",
+  "n": 21,
+  "source": "card_blacklist_20261211.xlsx",
+  "as_of": "2026-12-11T00:00:00+08:00",
   "rows": [
+    {
+      "record": "479993****1014",
+      "operator": "1903274266@qq.com",
+      "creation time": "2026-12-09 07:33:17",
+      "deadline": "-",
+      "state": "effected",
+      "remark": null,
+      "Sub MerchantNo": "",
+      "merchantNo": "P01010121636976"
+    },
+    {
+      "record": "544584****4008",
+      "operator": "1903274266@qq.com",
+      "creation time": "2026-12-08 08:46:53",
+      "deadline": "-",
+      "state": "effected",
+      "remark": null,
+      "Sub MerchantNo": "",
+      "merchantNo": "P01010121636976"
+    },
+    {
+      "record": "515530****3369",
+      "operator": "1903274266@qq.com",
+      "creation time": "2026-12-03 10:03:22",
+      "deadline": "-",
+      "state": "effected",
+      "remark": null,
+      "Sub MerchantNo": "",
+      "merchantNo": "P01010121636976"
+    },
     {
       "record": "483028****7606",
       "operator": "1903274266@qq.com",

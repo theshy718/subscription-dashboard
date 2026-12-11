@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:30:46.567090+08:00",
+  "generated_at": "2026-12-11T18:48:05.150108+08:00",
   "orders_file": "/home/box/Downloads/orders-2026-12-11.csv",
   "payermax_file": "/workspace/finance-model/out/payermax_all.csv.gz",
   "as_of_start": "2026-06-05 00:00:00",
@@ -84,10 +84,10 @@
   ],
   "path_subscription_status": {
     "n_shoudan": 344,
-    "n_matched_plan": 4398,
+    "n_matched_plan": 4412,
     "n_onetime_paths": 59,
     "n_conflict_plan_vs_payment": 9,
-    "n_mip_trade_desc_sub_without_plan_row": 191,
+    "n_mip_trade_desc_sub_without_plan_row": 2,
     "n_paths_with_payin_evidence": 4739,
     "conflict_examples": [
       {
@@ -233,7 +233,8 @@
       "orders_txn_type": "payermax_all.csv.gz txn_type + trade_desc (=MMC 订单查询 交易类型)"
     },
     "skipped": false,
-    "gap_note": "2026-12-09 official bill missing: 14 subscription first-purchase paths with no payin evidence left blank, not 收单"
+    "gap_note": "2026-12-09 official bill still missing (gap). The 14 subscription first-purchase paths from 2026-12-09 previously left blank now match official MMC plans in subscription_plans_20261211 (all EFFECTIVE) -> 生效中. Remaining blank: 2716 VIP_WEEK, 2729 VIP_MONTH_USD (2026-06-05 export gap). Plans: subscription_plans_20261211 = 7 MMC exports 2026-12-11 (11752) + 320 retained early plans from subscription_plans_20261202 (Created 2026-06-05..06-14); UID blacklist userid_blacklist_20261211 (421), card blacklist card_blacklist_20261211 (21).",
+    "plans_snapshot": "subscription_plans_20261211.xlsx"
   },
   "dual_source": {
     "matched_trade_ids": 16494,
@@ -264,18 +265,18 @@
     "n_last_attempt_from_pm_fail": 3489,
     "n_last_attempt_from_plat_fail": 13,
     "n_last_attempt_from_plat_pending": 0,
-    "userid_blacklist_file": "/workspace/subscription-cohort/customers/imports/userid_blacklist_20261202.xlsx",
-    "n_official_black": 394,
-    "n_official_black_effected_with_time": 394,
+    "userid_blacklist_file": "/workspace/subscription-cohort/customers/imports/userid_blacklist_20261211.xlsx",
+    "n_official_black": 421,
+    "n_official_black_effected_with_time": 421,
     "n_official_black_effected_missing_time": 0,
-    "n_expired_paths": 382,
-    "n_expired_with_last_attempt": 382,
+    "n_expired_paths": 371,
+    "n_expired_with_last_attempt": 371,
     "n_expired_fallback_last_success": 0,
     "n_expired_fallback_first_purchase": 0,
     "n_expired_missing_time": 0,
-    "n_expired_last_attempt_after_last_success": 320,
-    "n_black_paths": 399,
-    "n_black_with_creation_time": 399,
+    "n_expired_last_attempt_after_last_success": 318,
+    "n_black_paths": 426,
+    "n_black_with_creation_time": 426,
     "n_black_missing_creation_time": 0,
     "rule": "已过期时间=该路径最后一次发起支付（PayerMax SUCCESS/FAILED PAYMENT/MIP 为主，平台 已支付/失败/待支付 补缺口）；仅当订阅状态=已过期时填写。被拉黑时间=官方 UID 黑名单 creation time（effected）；仅当是否黑名单=是时填写。"
   }
