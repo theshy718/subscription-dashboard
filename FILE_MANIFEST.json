@@ -1,15 +1,15 @@
 {
-  "package": "dashboard_stock_mmc_20261211_plans_blacklist",
-  "sc_v": "20261211-bill20261210 (unchanged; customers.html not modified)",
-  "generated_at_stock": "2026-12-11T18:48:05.150108+08:00",
-  "generated_at_pack": "2026-12-11T18:48:52.774719+08:00",
-  "base": "live main 039d6ab (bill thru 2026-12-10, gap 2026-12-09)",
+  "package": "dashboard_overnight_2026-12-13_billfill1209",
+  "sc_v": "20261213-bill20261210-fill1209",
+  "generated_at_stock": "2026-12-13T01:35:32.963468+08:00",
+  "generated_at_pack": "2026-12-13T01:38:47+08:00",
+  "base": "live main fc05114 (bill thru 2026-12-10, gap 2026-12-09); local package only, not pushed",
   "invariants": {
     "n_customers": 4756,
     "n_unique_uids": 4673,
-    "sum_net": 495936.55,
+    "sum_net": 494646.93,
     "sum_gmv": 589744.03,
-    "sum_refund": 32158.3,
+    "sum_refund": 32816.6,
     "bill_day_max": 20261210,
     "as_of_end": "2026-12-10 23:59:59",
     "blacklist_paths": 426,
@@ -17,86 +17,96 @@
     "blacklist_uids": 421,
     "card_blacklist_n": 21,
     "gap_bill_days": [
-      "2026-12-09"
-    ]
+      "2026-12-11",
+      "2026-12-12"
+    ],
+    "gap_note": "2026-12-09 official bill ingested (MIP SUCCESS 110 / $4154.00). 2026-12-11 and 2026-12-12 absent from bill list; not fabricated. bill_day_max stays 20261210."
   },
   "status_counts": {
     "生效中": 4039,
-    "收单": 344,
     "已过期": 371,
+    "收单": 344,
     "空白": 2
   },
   "sources": {
     "plans": "subscription_plans_20261211.xlsx (12072 rows = 11752 new + 320 retained early from 20261202; Created 2026-06-05 19:18:03 ~ 2026-12-11 04:06:08)",
     "userid_blacklist": "userid_blacklist_20261211.xlsx (421)",
-    "card_blacklist": "card_blacklist_20261211.xlsx (21)"
+    "card_blacklist": "card_blacklist_20261211.xlsx (21)",
+    "orders": "/home/box/Downloads/orders-2026-12-12.csv"
   },
   "changed_files": [
-    "stock_customers.json",
+    "FILE_MANIFEST.json",
+    "RULES_CANONICAL.md",
+    "customers.html",
+    "finance.html",
+    "index.html",
+    "payback.html",
+    "real_renewal_rate.json",
+    "refund_by_tier.json",
+    "refund_by_tier_embed.json",
     "stock_customers.csv",
-    "stock_customers_meta.json",
-    "card_blacklist.json",
-    "FILE_MANIFEST.json"
+    "stock_customers.json",
+    "stock_customers_meta.json"
   ],
   "recommended_take": {
-    "fee_refund": 0.897,
-    "full_cost": 0.852
+    "fee_refund": 0.896,
+    "full_cost": 0.851
   },
   "files": [
     {
       "name": "index.html",
-      "bytes": 2679575,
-      "sha256": "55889873a814ccbb9968b0862ba0c3050f208ab0c56410cd881ea5020dee3096"
+      "bytes": 2747842,
+      "sha256": "02020a862f70e5a6aab0da03d9fb0ac86333334d953ab2e28380d653382b0bdf"
     },
     {
       "name": "payback.html",
       "bytes": 15121,
-      "sha256": "267048445f7421e9e012e0313b6283dc8d025c84ee1e65e612657000bae5ff18"
+      "sha256": "f75f67d2740aba2907ac23f3249a733313d7405af4dbf05ec0743af69f4950e1"
     },
     {
       "name": "finance.html",
-      "bytes": 10797,
-      "sha256": "d0c0189b670945baa03a8a909f79316bfc563a5ff31dee3940e4fa1483916b5e"
+      "bytes": 10796,
+      "sha256": "b9a814b2010019c9ab2d5508665ddc9081302a0d5ebad58ac2d0c51f1f0e3eaf"
     },
     {
       "name": "customers.html",
-      "bytes": 35719,
-      "sha256": "05cca59e443604547182e6ebff01bf568dd6225e22cfda346f631aed24e6959e"
+      "bytes": 35728,
+      "sha256": "303a31df4565cae60e3a704398ce213bf6734d7e4cf92150b4fba4dcde7f2fc9"
     },
     {
       "name": "stock_customers.json",
-      "bytes": 3066286,
-      "sha256": "567c129a896e679860fe2b7ab3d548a3ba5b2e6d21f977e44ece327cf88e6b32"
+      "bytes": 3065547,
+      "sha256": "bed25e27687311702fe3912b00b7b642461db660f2342dfbcc148c25091a5751"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 926629,
-      "sha256": "a0e22a4a81f783c982dd11d68b901d649545040eac15cab485bfb4a96ea184bd"
+      "bytes": 926499,
+      "sha256": "34f5ca5df1d320b68fe258c2e89c3db51f68c45d318147845bcd4c434b3d0bfa"
     },
     {
       "name": "stock_customers_meta.json",
-      "bytes": 11325,
-      "sha256": "66a2484b1541bfc156b931acc41015be1b3ffc1cbb337428430534c35d2a4df2"
+      "bytes": 10704,
+      "sha256": "4a0b6f1a1ad3a4ecc7a8addce291b409516a56fe69beeb70314f3aab3810286e"
     },
     {
       "name": "refund_by_tier_embed.json",
-      "bytes": 3937,
-      "sha256": "b67b8a1d9d682a1f9a7514bd5eaa1f854ed482f49f3535ec02cafd7fe6bb0a3d"
+      "bytes": 3954,
+      "sha256": "ff81d47235f71e202b0cd814f32360cda278ce04101a70fbe8b529e5ef6500c5"
     },
     {
       "name": "refund_by_tier.json",
-      "bytes": 5017,
-      "sha256": "a7cea8dfced60e15b8872cae8664edb53e5836e60fe87d514a47719399900b23"
+      "bytes": 5034,
+      "sha256": "95560ddbdad5bb2035c9839a04f034039e87a5123b962c217c9a7272fec6053c"
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 2109881,
-      "sha256": "0d01b16eb749ccd79392da9c4ecbf44e894f80acfd29fb24882027299a41f788"
+      "bytes": 2187147,
+      "sha256": "3fac01a8400c1916fbf9d41b62bf67217ec39fa21cce50c72cb1c1f99b41beb4"
     },
     {
       "name": "ops_spend_embed.json",
-      "bytes": 57908,
-      "sha256": "db73533247956acb4e1dc92e5c06f14342d7fa472ca99d4dcb51303fa3b17a48"
+      "bytes": 58365,
+      "sha256": "861e2b8e21b2cf5d1793171be61315217ce3263bd588c35cfa58177ad7005e9a"
     },
     {
       "name": "card_blacklist.json",
@@ -116,7 +126,7 @@
     {
       "name": "RULES_CANONICAL.md",
       "bytes": 4551,
-      "sha256": "1a14cd561910af0239d18e72bb56ca9a4d97928d6bb48ec76740acaada5b2355"
+      "sha256": "e2a11c3d892bf5ce12b0893d2224f0f17fca2a1151934e0c831dd82b35a30dbb"
     }
   ]
 }
