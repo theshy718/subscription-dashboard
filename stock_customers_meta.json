@@ -83,7 +83,7 @@
     "不改 CAC($160) / 不改 cohort 续订公式 / 不改净收益公式项"
   ],
   "path_subscription_status": {
-    "n_shoudan": 355,
+    "n_shoudan": 345,
     "n_matched_plan": 4441,
     "n_onetime_paths": 59,
     "n_conflict_plan_vs_payment": 9,

@@ -26,8 +26,8 @@
   "status_counts": {
     "生效中": 4047,
     "已过期": 373,
-    "收单": 355,
-    "空白": 21
+    "收单": 345,
+    "空白": 31
   },
   "sources": {
     "plans": "subscription_plans_20261211.xlsx (12072 rows / 8988 UIDs)",
@@ -76,18 +76,18 @@
     },
     {
       "name": "stock_customers.json",
-      "bytes": 3091182,
-      "sha256": "d8e0c6a951ef3e27033eadb7925b770127ca5ca19184c8ff97eb4e2904d50279"
+      "bytes": 3091122,
+      "sha256": "06aaa23c34f2477038859b916260c73874f4e4645c54980edb100912fc8e4fb0"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 934208,
-      "sha256": "2461ad171f07ef7a57f9203e154673e8f96c3fb85f151df1eb21fd6ed50242ea"
+      "bytes": 938948,
+      "sha256": "ccab48905d8abaa4fefd42b985a926f91bcb1f8af9327a42c0bbf55bcabf7be2"
     },
     {
       "name": "stock_customers_meta.json",
       "bytes": 10710,
-      "sha256": "10cc06e566cef5f4bcc8397db7db34b66116ebe78fa9b6e8a9ff01744bb0a577"
+      "sha256": "775212239872c114ebca86a3cfdd178a96eb2668d9190ce67a52af0862db5f4e"
     },
     {
       "name": "refund_by_tier_embed.json",
@@ -129,5 +129,6 @@
       "bytes": 4551,
       "sha256": "ad5efbafc8b131097eed942e7a0155078128e93d5ad66f8e147cdd1baaf3aded"
     }
-  ]
+  ],
+  "correction_note": "2026-12-14 correction: 10 subscription first-purchase paths on 2026-12-11 (订阅第0期, no MMC plan because plan snapshot ends 2026-12-11 04:06, and bill day 2026-12-11 missing) were labeled 收单; set back to blank. UIDs 589114, 589169, 270896, 589253, 493469, 589944, 532968, 590267, 589964, 590533."
 }
