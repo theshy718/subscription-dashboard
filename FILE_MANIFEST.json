@@ -1,130 +1,133 @@
 {
-  "package": "dashboard_overnight_2026-12-19_billfill1215_1217",
-  "sc_v": "20261219-bill20261217-fill1215-1217",
-  "generated_at_stock": "2026-12-19T01:40:18.154277+08:00",
-  "generated_at_pack": "2026-12-19T01:42:25+08:00",
-  "base": "live main 7ac3932 (afternoon 2026-12-18; bill window 2026-06-05~2026-12-14, 193 days; 12-15/12-16/12-17 absent)",
-  "invariants": {
-    "n_customers": 4892,
-    "n_unique_uids": 4809,
-    "sum_net": 516496.09,
-    "sum_gmv": 617598.63,
-    "sum_refund": 35379.8,
-    "bill_day_max": 20261217,
-    "as_of_end": "2026-12-17 23:59:59",
-    "blacklist_paths": 426,
-    "blacklist_no_paths": 4347,
-    "blacklist_blank_paths": 119,
-    "blacklist_uids": 421,
-    "card_blacklist_n": 21,
-    "gap_bill_days": [],
-    "gap_note": "Official bills 2026-12-15/16/17 ingested: MIP SUCCESS 105/$3964.50, 120/$4253.00, 114/$4303.60 = platform paid 105/120/114 each day (100% matched by Trade Order ID, 0 amount/UID mismatch, no non-PayerMax channel). Official window 2026-06-05..2026-12-17, 196 bill days, no gap inside range. 2026-12-18 bill not yet available. Finance GMV diff PM vs platform -59.70."
-  },
-  "status_counts": {
-    "生效中": 4047,
-    "已过期": 378,
-    "收单": 345,
-    "空白": 122
-  },
-  "sources": {
-    "plans": "subscription_plans_20261211.xlsx (12072 rows / 8988 UIDs)",
-    "userid_blacklist": "userid_blacklist_20261211.xlsx (421)",
-    "card_blacklist": "card_blacklist_20261211.xlsx (21)",
-    "orders": "/home/box/Downloads/orders-2026-12-18.csv"
-  },
-  "changed_files": [
-    "FILE_MANIFEST.json",
-    "customers.html",
-    "finance.html",
-    "index.html",
-    "payback.html",
-    "real_renewal_rate.json",
-    "refund_by_tier.json",
-    "refund_by_tier_embed.json",
-    "stock_customers.csv",
-    "stock_customers.json",
-    "stock_customers_meta.json"
+ "package": "dashboard_billfill_2026-12-20_bill1219_gap1218",
+ "sc_v": "20261220-bill20261219-gap1218",
+ "generated_at_stock": "2026-12-20T16:02:03.071655+08:00",
+ "generated_at_pack": "2026-12-20T16:03:42+08:00",
+ "base": "live main bb474aa (afternoon 2026-12-20 orders refresh; bill window 2026-06-05~2026-12-17, 196 days; stock bill_day_max 20261217)",
+ "invariants": {
+  "n_customers": 4933,
+  "n_unique_uids": 4850,
+  "sum_net": 524204.43,
+  "sum_gmv": 625891.23,
+  "sum_refund": 35559.3,
+  "bill_day_max": 20261219,
+  "as_of_end": "2026-12-19 23:59:59",
+  "blacklist_paths": 426,
+  "blacklist_no_paths": 4348,
+  "blacklist_blank_paths": 159,
+  "blacklist_uids": 421,
+  "card_blacklist_n": 21,
+  "gap_bill_days": [
+   20261218
   ],
-  "recommended_take": {
-    "fee_refund": 0.895,
-    "full_cost": 0.849
+  "gap_note": "Official bill 2026-12-19 ingested: MIP SUCCESS 118 / $4,288.20 = platform PAYERMAX paid 118 / $4,288.20 (118/118 matched by Trade Order ID, 0 amount/UID mismatch). Platform paid 12-19 total 120 / $4,328.00 includes 2 ANTOM weekly one-time $19.9 (UID 627134, 627173) not in PayerMax bill. Official bill 2026-12-18 NOT on bill page and not ingested: GAP 2026-12-18 inside window. Official window 2026-06-05..2026-12-19, 197 bill days, 1 gap (2026-12-18). Finance GMV diff PM vs platform -4,064.10 = 12-18 platform paid 104/$3,964.60 + 12-19 ANTOM 2/$39.80 + prior -59.70. 20 new 12-18 first-purchase subscription paths left blank by gap-bill rule; 84 existing paths 对账覆盖 full->partial (all paid on 12-18). Finance 14-day P&L shows 2026-12-18 as 估算."
+ },
+ "status_counts": {
+  "生效中": 4047,
+  "已过期": 378,
+  "收单": 347,
+  "空白": 161
+ },
+ "sources": {
+  "plans": "subscription_plans_20261211.xlsx (12072 rows / 8988 UIDs)",
+  "userid_blacklist": "userid_blacklist_20261211.xlsx (421)",
+  "card_blacklist": "card_blacklist_20261211.xlsx (21)",
+  "orders": "/home/box/Downloads/orders-2026-12-20.csv",
+  "bill_20261219": "/home/box/Downloads/20260526P01B66000028000016_20261219_20261219.zip sha256 c142a46f2568aa9516e33e3c69512210a8a4f87250d5a626313d9f0f618501f3"
+ },
+ "changed_files": [
+  "FILE_MANIFEST.json",
+  "customers.html",
+  "finance.html",
+  "index.html",
+  "payback.html",
+  "real_renewal_rate.json",
+  "refund_by_tier.json",
+  "refund_by_tier_embed.json",
+  "stock_customers.csv",
+  "stock_customers.json",
+  "stock_customers_meta.json"
+ ],
+ "recommended_take": {
+  "fee_refund": 0.895,
+  "full_cost": 0.849
+ },
+ "files": [
+  {
+   "name": "index.html",
+   "bytes": 2936727,
+   "sha256": "18ace6d4a80df2f858adae10c1cb3db233b55f50a3bba3e725db67dadc69a22b"
   },
-  "files": [
-    {
-      "name": "index.html",
-      "bytes": 2850127,
-      "sha256": "0feb7dbb4d8254cc427b3ed28c7e23659d785b35437a547bca9037948e876fb1"
-    },
-    {
-      "name": "payback.html",
-      "bytes": 15116,
-      "sha256": "3b3755afd982da38da9b1ede54ee638a1837af1a20f41128aeb91a0cee2ee66c"
-    },
-    {
-      "name": "finance.html",
-      "bytes": 10787,
-      "sha256": "eb2512d657e71f3aa733d2368691c181e6b22c476d56f5a141f3beb9cc5415ba"
-    },
-    {
-      "name": "customers.html",
-      "bytes": 35733,
-      "sha256": "5e591b0aa8b92ce7c76d4e5f3669956005ceb069129f3db8cd21040d8a346ec6"
-    },
-    {
-      "name": "stock_customers.json",
-      "bytes": 3289600,
-      "sha256": "ac2725a032bf47993fe94d2d946fd3d31349c5993157fef28fc735b70ef8ea02"
-    },
-    {
-      "name": "stock_customers.csv",
-      "bytes": 951905,
-      "sha256": "89a68ff64fe81ef4b95d938886ec5c4780b4df48e6e673a62e4e3b9de7a6961f"
-    },
-    {
-      "name": "stock_customers_meta.json",
-      "bytes": 10983,
-      "sha256": "8645badefd08086e3de4f27b217eafff1ffbbd3ddebeda2fcfd84e36c9246b60"
-    },
-    {
-      "name": "refund_by_tier_embed.json",
-      "bytes": 3989,
-      "sha256": "5e42f854b8641e9aa6794b26c21750b91275cf31120e1c07331250bf23ec58f5"
-    },
-    {
-      "name": "refund_by_tier.json",
-      "bytes": 5069,
-      "sha256": "174ec755d3a52eb5c29a55cbe798727bf466b4ad57ce81687604c1f43f612d1e"
-    },
-    {
-      "name": "real_renewal_rate.json",
-      "bytes": 2266565,
-      "sha256": "e9d7622bd3e15a668cd5cc4337b021915028b14daca4bb0506afb9cb6a4d060e"
-    },
-    {
-      "name": "ops_spend_embed.json",
-      "bytes": 62373,
-      "sha256": "653d6307114f26ef9502311bb3816cc24ecf741ec9de34aee99a0adbbefde2e3"
-    },
-    {
-      "name": "card_blacklist.json",
-      "bytes": 5837,
-      "sha256": "66711ab27e8a859196ffed9ca4d41d69e00d0ea47471c12bbb30a4adaaf7a247"
-    },
-    {
-      "name": "README.md",
-      "bytes": 1719,
-      "sha256": "2353f50e2dcfb1579dc06d94664e8398f4e654bd1045f061b023f86f673e046a"
-    },
-    {
-      "name": "DEPLOY.md",
-      "bytes": 1368,
-      "sha256": "44ab6f0c33c0c48d6768b921b64536f4da785dd66d43a5ecd16df3c8610351cb"
-    },
-    {
-      "name": "RULES_CANONICAL.md",
-      "bytes": 4551,
-      "sha256": "ad5efbafc8b131097eed942e7a0155078128e93d5ad66f8e147cdd1baaf3aded"
-    }
-  ],
-  "correction_note": "2026-12-14 correction: 10 subscription first-purchase paths on 2026-12-11 (订阅第0期, no MMC plan because plan snapshot ends 2026-12-11 04:06, and bill day 2026-12-11 missing) were labeled 收单; set back to blank. UIDs 589114, 589169, 270896, 589253, 493469, 589944, 532968, 590267, 589964, 590533. | 2026-12-15: bill day 2026-12-11 ingested; the 10 paths now have MIP evidence and the builder itself outputs blank (no manual correction needed); statuses unchanged vs live. | 2026-12-16: bill day 2026-12-14 ingested; existing 4796 paths status unchanged; 26 new paths: 12 first purchases on 2026-12-14 = blank (MIP evidence, no MMC plan row); 14 first purchases on 2026-12-13 (bill day missing): 12 = 收单, 2 = 已过期 (UID 94239, 566891 matched older EXPIRED MMC plan rows) — likely mislabels caused by missing 12-13 bill, not hand-edited, pending review. | 2026-12-16 ~01:45 stock decision: 12 paths with first purchase on 2026-12-13 (UID 596019, 561281, 596170, 596270, 581955, 595773, 596455, 589170, 488474, 596626, 596858, 561267; platform 摘要 'PayerMax 订阅第0期', no MMC plan row, bill day 2026-12-13 missing) changed 收单 -> blank by a durable builder rule in build_stock_customers.py (gap-bill blank: remainder-only 收单 + no PayerMax payin evidence + first-purchase bill day is a gap inside the ingested range + subscription 摘要, not 充值/ONETIME/Antom). UID 94239, 566891 (first purchase 2026-12-13) keep 已过期: matched older EXPIRED MMC plan rows (2026-06-22 / 2026-12-07), rule 2, same live treatment as UID 322641 / 580047; recheck when 12-13 bill arrives. 568352 (Antom 充值, 12-12) stays 收单; ONETIME 59 stay 收单; existing 4796 paths unchanged. Status 生效中4047 / 已过期375 / 收单345 / 空白55. 2026-12-16 display fix: index payback note showed take 0.85; part4_emit.py now formats it as 0.850. | 2026-12-17: bill day 2026-12-13 ingested; all 4822 existing paths keep status (0 changes): the 12 blank 2026-12-13 subscription first purchases now have MIP evidence but still no MMC plan row (snapshot 20261211) -> stay blank; 94239, 566891 stay 已过期 (matched older EXPIRED plan); the 12 blank 12-14 paths, the 10 blank 12-11 UIDs stay blank; 568352 (Antom 充值) stays 收单. Status 生效中4047 / 已过期375 / 收单345 / 空白55. Recommended full-cost take 0.850 -> 0.849 (measured 0.849273); fee+refund 0.895 unchanged. | 2026-12-19: bill days 2026-12-15/16/17 ingested; all 4822 existing paths keep status and blacklist (0 changes); 70 new paths (first purchase 12-15: 26, 12-16: 28, 12-17: 16): 67 blank (MIP evidence, no MMC plan row in 20261211 snapshot), 3 已过期 (UID 182698, 159388, 388981 matched older EXPIRED MMC plan rows). Status 生效中4047 / 已过期378 / 收单345 / 空白122. Recommended take unchanged 0.895 / 0.849 (measured fee+refund 0.894857, full 0.848926). Index inline OPS_SPEND kept as published on 7ac3932 (133 rows through mt_day 2026-12-16)."
+  {
+   "name": "payback.html",
+   "bytes": 15124,
+   "sha256": "93a3242ed97ee34e80a9b482623787bcb76cced0be1f98e898c6479c66cba8a8"
+  },
+  {
+   "name": "finance.html",
+   "bytes": 10806,
+   "sha256": "a1d6282a3e352dbae0ed903e44d8943a25cd7675c9b0d4a97016f5f92e1d3c3a"
+  },
+  {
+   "name": "customers.html",
+   "bytes": 35727,
+   "sha256": "9d6b326471d87dbdfb7dcb0f4b304fa1295efc89783538ed4c31ac7a033254f7"
+  },
+  {
+   "name": "stock_customers.json",
+   "bytes": 3318259,
+   "sha256": "59c902c71d51ec42c2010b4092a4b0a755d429a2502d633205d3630f01d81d68"
+  },
+  {
+   "name": "stock_customers.csv",
+   "bytes": 959609,
+   "sha256": "9777fcf2e64a1df110ec7ed5502efa9fab1f7bc1a964702c3b3bb640de513409"
+  },
+  {
+   "name": "stock_customers_meta.json",
+   "bytes": 13161,
+   "sha256": "45b3eb5c0e567374625cb2874c3b36b5aafe962be49d6f20d8f7b38d47d0c554"
+  },
+  {
+   "name": "refund_by_tier_embed.json",
+   "bytes": 3987,
+   "sha256": "b100b316a2fb8e28ae6738515b99fa8f585d7b2299519df2bf6b15645b44cd39"
+  },
+  {
+   "name": "refund_by_tier.json",
+   "bytes": 5067,
+   "sha256": "27a3dfb710507921caf93c3d6714f3552637075522cc7665bf68589f443024c7"
+  },
+  {
+   "name": "real_renewal_rate.json",
+   "bytes": 2360387,
+   "sha256": "c7d28691cdffe9d7ee86aeb332f67075ed70f5f59abc6d9a54fa3ce78938b7ce"
+  },
+  {
+   "name": "ops_spend_embed.json",
+   "bytes": 62402,
+   "sha256": "7b136d1a9632af7639d6a7ffbd6651fe8969a564e703d957c479b518ba703ce6"
+  },
+  {
+   "name": "card_blacklist.json",
+   "bytes": 5837,
+   "sha256": "66711ab27e8a859196ffed9ca4d41d69e00d0ea47471c12bbb30a4adaaf7a247"
+  },
+  {
+   "name": "README.md",
+   "bytes": 1719,
+   "sha256": "2353f50e2dcfb1579dc06d94664e8398f4e654bd1045f061b023f86f673e046a"
+  },
+  {
+   "name": "DEPLOY.md",
+   "bytes": 1368,
+   "sha256": "44ab6f0c33c0c48d6768b921b64536f4da785dd66d43a5ecd16df3c8610351cb"
+  },
+  {
+   "name": "RULES_CANONICAL.md",
+   "bytes": 4551,
+   "sha256": "ad5efbafc8b131097eed942e7a0155078128e93d5ad66f8e147cdd1baaf3aded"
+  }
+ ],
+ "correction_note": "2026-12-14 correction: 10 subscription first-purchase paths on 2026-12-11 (订阅第0期, no MMC plan because plan snapshot ends 2026-12-11 04:06, and bill day 2026-12-11 missing) were labeled 收单; set back to blank. UIDs 589114, 589169, 270896, 589253, 493469, 589944, 532968, 590267, 589964, 590533. | 2026-12-15: bill day 2026-12-11 ingested; the 10 paths now have MIP evidence and the builder itself outputs blank (no manual correction needed); statuses unchanged vs live. | 2026-12-16: bill day 2026-12-14 ingested; existing 4796 paths status unchanged; 26 new paths: 12 first purchases on 2026-12-14 = blank (MIP evidence, no MMC plan row); 14 first purchases on 2026-12-13 (bill day missing): 12 = 收单, 2 = 已过期 (UID 94239, 566891 matched older EXPIRED MMC plan rows) — likely mislabels caused by missing 12-13 bill, not hand-edited, pending review. | 2026-12-16 ~01:45 stock decision: 12 paths with first purchase on 2026-12-13 (UID 596019, 561281, 596170, 596270, 581955, 595773, 596455, 589170, 488474, 596626, 596858, 561267; platform 摘要 'PayerMax 订阅第0期', no MMC plan row, bill day 2026-12-13 missing) changed 收单 -> blank by a durable builder rule in build_stock_customers.py (gap-bill blank: remainder-only 收单 + no PayerMax payin evidence + first-purchase bill day is a gap inside the ingested range + subscription 摘要, not 充值/ONETIME/Antom). UID 94239, 566891 (first purchase 2026-12-13) keep 已过期: matched older EXPIRED MMC plan rows (2026-06-22 / 2026-12-07), rule 2, same live treatment as UID 322641 / 580047; recheck when 12-13 bill arrives. 568352 (Antom 充值, 12-12) stays 收单; ONETIME 59 stay 收单; existing 4796 paths unchanged. Status 生效中4047 / 已过期375 / 收单345 / 空白55. 2026-12-16 display fix: index payback note showed take 0.85; part4_emit.py now formats it as 0.850. | 2026-12-17: bill day 2026-12-13 ingested; all 4822 existing paths keep status (0 changes): the 12 blank 2026-12-13 subscription first purchases now have MIP evidence but still no MMC plan row (snapshot 20261211) -> stay blank; 94239, 566891 stay 已过期 (matched older EXPIRED plan); the 12 blank 12-14 paths, the 10 blank 12-11 UIDs stay blank; 568352 (Antom 充值) stays 收单. Status 生效中4047 / 已过期375 / 收单345 / 空白55. Recommended full-cost take 0.850 -> 0.849 (measured 0.849273); fee+refund 0.895 unchanged. | 2026-12-19: bill days 2026-12-15/16/17 ingested; all 4822 existing paths keep status and blacklist (0 changes); 70 new paths (first purchase 12-15: 26, 12-16: 28, 12-17: 16): 67 blank (MIP evidence, no MMC plan row in 20261211 snapshot), 3 已过期 (UID 182698, 159388, 388981 matched older EXPIRED MMC plan rows). Status 生效中4047 / 已过期378 / 收单345 / 空白122. Recommended take unchanged 0.895 / 0.849 (measured fee+refund 0.894857, full 0.848926). Index inline OPS_SPEND kept as published on 7ac3932 (133 rows through mt_day 2026-12-16)."
 }
