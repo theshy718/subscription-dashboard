@@ -1,8 +1,8 @@
 {
-  "package": "dashboard_morning_2026-12-21",
+  "package": "dashboard_afternoon_2026-12-21",
   "sc_v": "20261221-bill20261218-fill1218",
   "generated_at_stock": "2026-12-21T01:40:33.359633+08:00",
-  "generated_at_pack": "2026-12-21T10:30:00+08:00",
+  "generated_at_pack": "2026-12-21T16:00:00+08:00",
   "base": "live main 3170531 (12-19 official bill ingested; gap 2026-12-18). This package also carries the unpublished 2026-12-21 01:46 fill of official bill 2026-12-18, plus the 2026-12-21 10:22 orders refresh (orders-2026-12-21.csv).",
   "invariants": {
     "n_customers": 4933,
@@ -38,14 +38,7 @@
     "FILE_MANIFEST.json",
     "index.html",
     "payback.html",
-    "finance.html",
-    "customers.html",
-    "stock_customers.json",
-    "stock_customers.csv",
-    "stock_customers_meta.json",
-    "refund_by_tier.json",
-    "refund_by_tier_embed.json",
-    "real_renewal_rate.json"
+    "ops_spend_embed.json"
   ],
   "recommended_take": {
     "fee_refund": 0.894,
@@ -54,13 +47,13 @@
   "files": [
     {
       "name": "index.html",
-      "bytes": 2955032,
-      "sha256": "c375bea1b2e847d07f3c44eb79fd75820845b8c681acf82477df80cadb633d1f"
+      "bytes": 2956056,
+      "sha256": "85e3089c04276a85d318f1b0742e4e6a96f872506bb2baa23fd6159f7e37a2f5"
     },
     {
       "name": "payback.html",
       "bytes": 15123,
-      "sha256": "826d4d1c46d333ee3c6f576829226cd3c41de559281e3bd586bed738383358de"
+      "sha256": "8ccee07695fba4aeb49fbdc23e71d0108d3cdd8bddbbbaa6d39925a5a2cb04b9"
     },
     {
       "name": "finance.html",
@@ -104,8 +97,8 @@
     },
     {
       "name": "ops_spend_embed.json",
-      "bytes": 62402,
-      "sha256": "7b136d1a9632af7639d6a7ffbd6651fe8969a564e703d957c479b518ba703ce6"
+      "bytes": 63301,
+      "sha256": "2a653aa698faf19b23e4370516bb0a2d5148a436a742050172ab79a931ed1aaa"
     },
     {
       "name": "card_blacklist.json",
