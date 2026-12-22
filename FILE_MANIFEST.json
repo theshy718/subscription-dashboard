@@ -1,9 +1,9 @@
 {
-  "package": "dashboard_morning_2026-12-22",
-  "sc_v": "20261222-morning",
+  "package": "dashboard_ops_refresh_2026-12-22",
+  "sc_v": "20261222-ops-refresh",
   "generated_at_stock": "2026-12-22T01:32:56.469543+08:00",
-  "generated_at_pack": "2026-12-22T10:30:16+08:00",
-  "base": "live overnight 2026-12-22 01:35 main 36703c8 (bill 2026-12-20). Morning refresh from orders-2026-12-22.csv exported 10:28, covering through 2026-12-22 10:19:48. Yesterday 2026-12-21 finalized.",
+  "generated_at_pack": "2026-12-22T15:48:39+08:00",
+  "base": "live main 417dd6f (2026-12-22 morning orders refresh, orders-2026-12-22.csv). Ops spend refresh only from Kdocs \"郭海涛-熊双双-朱惠泽每日消耗开单统计 (62).xlsx\" downloaded 2026-12-22 15:46 (Kdocs last modified 15:43).",
   "invariants": {
     "n_customers": 4948,
     "n_unique_uids": 4865,
@@ -33,12 +33,12 @@
     "orders": "/home/box/Downloads/orders-2026-12-22.csv",
     "bill_20261219": "/home/box/Downloads/20260526P01B66000028000016_20261219_20261219.zip sha256 c142a46f2568aa9516e33e3c69512210a8a4f87250d5a626313d9f0f618501f3",
     "bill_20261218": "/home/box/Downloads/20260526P01B66000028000016_20261218_20261218.zip sha256 5fcf4f2d67a9c77e073a8e9699d71f4bfc07c8edb18f2e1fb0b233cc724e5538",
-    "bill_20261220": "/home/box/Downloads/20260526P01B66000028000016_20261220_20261220.zip"
+    "bill_20261220": "/home/box/Downloads/20260526P01B66000028000016_20261220_20261220.zip",
+    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (62).xlsx sha256 35e852dd9b23d76fcce60806e4bbf8be69ebfaaa55e81552fb360c14704e4920"
   },
   "changed_files": [
     "index.html",
-    "payback.html",
-    "real_renewal_rate.json",
+    "ops_spend_embed.json",
     "FILE_MANIFEST.json"
   ],
   "recommended_take": {
@@ -48,8 +48,8 @@
   "files": [
     {
       "name": "index.html",
-      "bytes": 2972334,
-      "sha256": "e4b731ee98074b5414d1026f720225a69f1f27a6ec6a32cb2e0a1f0fdb9257d1"
+      "bytes": 2972336,
+      "sha256": "d93a106dfea6dfde59c7092443c3a1db2628569d0d96f07270e76445fe9e2917"
     },
     {
       "name": "payback.html",
@@ -98,8 +98,8 @@
     },
     {
       "name": "ops_spend_embed.json",
-      "bytes": 63301,
-      "sha256": "2a653aa698faf19b23e4370516bb0a2d5148a436a742050172ab79a931ed1aaa"
+      "bytes": 63303,
+      "sha256": "bad2bb93d7e205b26a6d0a17d86764eb245cb9b68911ac55742f0a7e8174cfc1"
     },
     {
       "name": "card_blacklist.json",
@@ -122,5 +122,6 @@
       "sha256": "ad5efbafc8b131097eed942e7a0155078128e93d5ad66f8e147cdd1baaf3aded"
     }
   ],
-  "correction_note": "Morning 2026-12-22: orders refreshed. Stock/finance unchanged, bill_day_max 20261220. Ops spend not refreshed this run (Kdocs not re-downloaded); ops_spend_embed unchanged. CAC 160, take 0.848/0.894."
+  "correction_note": "Morning 2026-12-22: orders refreshed. Stock/finance unchanged, bill_day_max 20261220. Ops spend not refreshed this run (Kdocs not re-downloaded); ops_spend_embed unchanged. CAC 160, take 0.848/0.894.",
+  "ops_spend_note": "Ops spend: mt_day 2026-12-18, 12-19, 12-20 now complete (complete=false -> true); 12-21 partially filled (郭海涛 0/0, 朱惠泽 单数 4 with 消耗 cell \"=\", 熊双双 empty) stays complete=false. Pre-filled typo row \"202612222 16：00-20261223 16：00\" is skipped by parse_ops_spend.py DATE_RE (not a valid 8-digit date), so it is not in the embed. payback.html unchanged (no ops spend data). Stock/finance/refund/real renewal unchanged. CAC 160, take 0.848/0.894."
 }
