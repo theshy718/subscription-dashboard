@@ -1,9 +1,9 @@
 {
-  "package": "dashboard_ops_refresh_2026-12-22",
-  "sc_v": "20261222-ops-refresh",
+  "package": "dashboard_afternoon_2026-12-22",
+  "sc_v": "20261222-afternoon",
   "generated_at_stock": "2026-12-22T01:32:56.469543+08:00",
-  "generated_at_pack": "2026-12-22T15:48:39+08:00",
-  "base": "live main 417dd6f (2026-12-22 morning orders refresh, orders-2026-12-22.csv). Ops spend refresh only from Kdocs \"郭海涛-熊双双-朱惠泽每日消耗开单统计 (62).xlsx\" downloaded 2026-12-22 15:46 (Kdocs last modified 15:43).",
+  "generated_at_pack": "2026-12-22T16:02:06+08:00",
+  "base": "live main 7801cab (2026-12-22 15:52 ops spend refresh). Afternoon report: orders refreshed from afternoon export /home/box/Downloads/orders-2026-12-22 (2).csv (15:58, 26735 rows, sha256 4ea77178…). Kdocs (63) downloaded 15:59, byte-identical to (62); ops_spend_embed unchanged.",
   "invariants": {
     "n_customers": 4948,
     "n_unique_uids": 4865,
@@ -30,15 +30,17 @@
     "plans": "subscription_plans_20261211.xlsx (12072 rows / 8988 UIDs)",
     "userid_blacklist": "userid_blacklist_20261211.xlsx (421)",
     "card_blacklist": "card_blacklist_20261211.xlsx (21)",
-    "orders": "/home/box/Downloads/orders-2026-12-22.csv",
+    "orders": "/home/box/Downloads/orders-2026-12-22.csv (afternoon export 15:58, sha256 4ea771780288a00da7542fa57b47a3d45a571eca09a0800f82462797455aa44c)",
     "bill_20261219": "/home/box/Downloads/20260526P01B66000028000016_20261219_20261219.zip sha256 c142a46f2568aa9516e33e3c69512210a8a4f87250d5a626313d9f0f618501f3",
     "bill_20261218": "/home/box/Downloads/20260526P01B66000028000016_20261218_20261218.zip sha256 5fcf4f2d67a9c77e073a8e9699d71f4bfc07c8edb18f2e1fb0b233cc724e5538",
     "bill_20261220": "/home/box/Downloads/20260526P01B66000028000016_20261220_20261220.zip",
-    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (62).xlsx sha256 35e852dd9b23d76fcce60806e4bbf8be69ebfaaa55e81552fb360c14704e4920"
+    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (63).xlsx sha256 35e852dd9b23d76fcce60806e4bbf8be69ebfaaa55e81552fb360c14704e4920"
   },
   "changed_files": [
     "index.html",
-    "ops_spend_embed.json",
+    "payback.html",
+    "finance.html",
+    "real_renewal_rate.json",
     "FILE_MANIFEST.json"
   ],
   "recommended_take": {
@@ -48,18 +50,18 @@
   "files": [
     {
       "name": "index.html",
-      "bytes": 2972336,
-      "sha256": "d93a106dfea6dfde59c7092443c3a1db2628569d0d96f07270e76445fe9e2917"
+      "bytes": 2971538,
+      "sha256": "debd52e9bbccf0a2c63b70e7abe95959b57079a24541e10cfffb77514af0b3c9"
     },
     {
       "name": "payback.html",
       "bytes": 15123,
-      "sha256": "0471da55b5fc4b8a5c1ec7a26255ca302f5aee7365c303e58b2679f86ed6d87b"
+      "sha256": "75119db340122c586dba8c955185ccc373cc59c2fcd4b500ee8d584055bb296c"
     },
     {
       "name": "finance.html",
-      "bytes": 10797,
-      "sha256": "7e4e93a6f817a10d6160e1c2598e2d5370b235bd4da9b923646770c90b767fac"
+      "bytes": 10804,
+      "sha256": "a79dd3bcb26fafc71e3c27f1388555e68a81e0817c38843fca38d30b05e6fa34"
     },
     {
       "name": "customers.html",
@@ -93,8 +95,8 @@
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 2387792,
-      "sha256": "64e7a6a3580e9f6d60f9cab44df66af3d3e4fe05aacadc47d23fe8314ae378e5"
+      "bytes": 2387798,
+      "sha256": "08f31ba3479208f7bfcc63efa31a4f4b8ea942228592af93986d493ce77b1eef"
     },
     {
       "name": "ops_spend_embed.json",
@@ -122,6 +124,6 @@
       "sha256": "ad5efbafc8b131097eed942e7a0155078128e93d5ad66f8e147cdd1baaf3aded"
     }
   ],
-  "correction_note": "Morning 2026-12-22: orders refreshed. Stock/finance unchanged, bill_day_max 20261220. Ops spend not refreshed this run (Kdocs not re-downloaded); ops_spend_embed unchanged. CAC 160, take 0.848/0.894.",
+  "correction_note": "Afternoon 2026-12-22: index/payback/finance/real_renewal_rate rebuilt from afternoon orders export (includes 12-22 intraday orders). 12-21 paid figures unchanged vs morning (112 / $4,113.8). Stock/customers unchanged, bill_day_max 20261220 (12-21 official bill not ingested). Ops spend unchanged: mt_day 2026-12-21 still partial. CAC 160, take 0.848/0.894.",
   "ops_spend_note": "Ops spend: mt_day 2026-12-18, 12-19, 12-20 now complete (complete=false -> true); 12-21 partially filled (郭海涛 0/0, 朱惠泽 单数 4 with 消耗 cell \"=\", 熊双双 empty) stays complete=false. Pre-filled typo row \"202612222 16：00-20261223 16：00\" is skipped by parse_ops_spend.py DATE_RE (not a valid 8-digit date), so it is not in the embed. payback.html unchanged (no ops spend data). Stock/finance/refund/real renewal unchanged. CAC 160, take 0.848/0.894."
 }
