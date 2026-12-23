@@ -1,9 +1,9 @@
 {
-  "package": "dashboard_morning_2026-12-23",
-  "sc_v": "20261223-morning",
+  "package": "dashboard_afternoon_2026-12-23",
+  "sc_v": "20261223-afternoon",
   "generated_at_stock": "2026-12-22T01:32:56.469543+08:00",
-  "generated_at_pack": "2026-12-23T10:26:06+08:00",
-  "base": "live main b89c718 (afternoon report 2026-12-22). Morning report: orders /home/box/Downloads/orders-2026-12-23.csv (10:23, 26839 rows, sha256 b5a2f4e1…). Kdocs (64) downloaded 10:24: mt_day 12-21 now complete (总消耗 $1,610.28 / 24单); 12-22 not yet entered. Restored 退款率·分档 columns 真实生效中用户/剔除已过期后续订率 that the 12-22 afternoon rebuild had dropped.",
+  "generated_at_pack": "2026-12-23T15:59:17+08:00",
+  "base": "live main 930a51e (morning report 2026-12-23). Afternoon report: orders /home/box/Downloads/orders-2026-12-23.csv (15:53 export, 26865 rows, sha256 b9fec77d…). Kdocs (65) 15:54 identical to morning (64); mt_day 2026-12-22 row is typo-dated and empty, all three operators unfilled. Ingested official PayerMax bill 2026-12-22 (MIP success 113 / $4,018.70, matches platform); bill 2026-12-21 not on backend yet, gap marked. bill window 2026-06-05..2026-12-22, 200 days with 12-21 gap. Recommended take 0.847/0.894. Stock n=4994 UID=4911 sum_net=532486.53.",
   "invariants": {
     "n_customers": 4948,
     "n_unique_uids": 4865,
@@ -37,31 +37,35 @@
     "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (64).xlsx sha256 972c13645becd37c439159320ee536834d71d8ff960ba72e6ad312b4bc7318ca"
   },
   "changed_files": [
+    "finance.html",
     "index.html",
     "payback.html",
     "real_renewal_rate.json",
-    "ops_spend_embed.json",
-    "FILE_MANIFEST.json"
+    "refund_by_tier.json",
+    "refund_by_tier_embed.json",
+    "stock_customers.csv",
+    "stock_customers.json",
+    "stock_customers_meta.json"
   ],
   "recommended_take": {
     "fee_refund": 0.894,
-    "full_cost": 0.848
+    "full_cost": 0.847
   },
   "files": [
     {
       "name": "index.html",
-      "bytes": 2988263,
-      "sha256": "958d048faf12bb6846d1354ddb8e80eb700a8ae3e7185f85eff9b92c19a99f5b"
+      "bytes": 2988328,
+      "sha256": "9d6b9678fd10c7359407e9176b79089200f42218d1b18b594cdc0607bc619d09"
     },
     {
       "name": "payback.html",
-      "bytes": 15117,
-      "sha256": "03d1a506c523a10855366fbb0390470c4b2c5cefa899b6f368484bd6ae1e5647"
+      "bytes": 15118,
+      "sha256": "f70c5835bdd20849e008eaa54718ee51263398f1159dc04200057e29031840f0"
     },
     {
       "name": "finance.html",
-      "bytes": 10804,
-      "sha256": "a79dd3bcb26fafc71e3c27f1388555e68a81e0817c38843fca38d30b05e6fa34"
+      "bytes": 10806,
+      "sha256": "32fe67b388069c3b12b2c10f61ac317495ea62390a26e69ce8bd6ae065215091"
     },
     {
       "name": "customers.html",
@@ -70,33 +74,33 @@
     },
     {
       "name": "stock_customers.json",
-      "bytes": 3187643,
-      "sha256": "1b85e48ba57f15322d0585e24fefa6f56dcaba92e79d966e9a1932d1b3fa6fbb"
+      "bytes": 3218232,
+      "sha256": "97f86d66ed0b404e9ab1d1662cc15caf22a67c26d2d0b19516374ac4c94abb84"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 962316,
-      "sha256": "a857620484e4feb77a5757eda4fe3b40699ba5e66e1b05eb5a28f5bde3d84a51"
+      "bytes": 970944,
+      "sha256": "58d3a194dd625ed408e3463cfc915aa9611643a3ce3d002919ed1e83e1583844"
     },
     {
       "name": "stock_customers_meta.json",
-      "bytes": 10985,
-      "sha256": "72ade0e649da6e64a7b056c362b098e91a1ab77c001b7ccdda90891b6ca1d63b"
+      "bytes": 13279,
+      "sha256": "f870f8aabbbcf5efc97107c1b1e3de5cccdfcd64bf35e5b279fb3881d87b53c1"
     },
     {
       "name": "refund_by_tier_embed.json",
-      "bytes": 3986,
-      "sha256": "887379fa5fa1e5b43061270a9d4f4dc81b3cf553c3d81de16ce8f4f9bfeb0165"
+      "bytes": 3988,
+      "sha256": "7c42273338e0bea2b287ed406ce96880503d3594b45a80f28e238735dcd1b52b"
     },
     {
       "name": "refund_by_tier.json",
-      "bytes": 5066,
-      "sha256": "3fc1d4b724be526aa4cb8177e34711f786b022741a7ab08eb833c8166b5c3433"
+      "bytes": 5068,
+      "sha256": "d3a109e76fcd3ff0f20aab0852eb1273920b920546cbdd90e23c6f69bda0630a"
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 2401490,
-      "sha256": "13217872c7da843da021fa1d01f1fb0758e1288510e106c88afb282b6ed53978"
+      "bytes": 2401504,
+      "sha256": "3dc8301f878a6a73264394a80ea6d48c124a6668f59ff0b8ee006791f1e3d2a0"
     },
     {
       "name": "ops_spend_embed.json",
@@ -125,5 +129,5 @@
     }
   ],
   "correction_note": "Morning 2026-12-23: index/payback/real_renewal_rate/ops_spend_embed rebuilt from orders-2026-12-23.csv. Restored 退款率·分档 columns 真实生效中用户/真实生效中路径/已过期路径/剔除已过期后续订率 dropped by the 2026-12-22 afternoon rebuild. Stock/finance/customers unchanged, bill_day_max 20261220. CAC 160, take 0.848/0.894.",
-  "ops_spend_note": "Ops spend: Kdocs (64) 2026-12-23 10:24 — mt_day 2026-12-21 now complete (郭海涛 0/0, 朱惠泽 175.55/4, 熊双双 1434.73/20, 总消耗 $1,610.28 / 24单). mt_day 2026-12-22 has no valid row yet (typo-dated empty rows skipped). Morning digest omits 💸 because yesterday mt_day 12-22 is not complete. CAC 160 unchanged."
+  "ops_spend_note": "Ops spend: Kdocs (65) 2026-12-23 15:54 identical to morning (64). mt_day 2026-12-21 complete (总消耗 $1,610.28 / 24单). mt_day 2026-12-22 has no valid data (typo date 202612222, operator cells empty). CAC 160 unchanged."
 }
