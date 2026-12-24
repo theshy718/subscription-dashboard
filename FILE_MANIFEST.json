@@ -1,9 +1,9 @@
 {
-  "package": "dashboard_morning_2026-12-24",
-  "sc_v": "20261224-morning",
+  "package": "dashboard_afternoon_2026-12-24",
+  "sc_v": "20261224-afternoon",
   "generated_at_stock": "2026-12-22T01:32:56.469543+08:00",
-  "generated_at_pack": "2026-12-24T10:26:56+08:00",
-  "base": "live main 6278d50 (afternoon report 2026-12-23). Morning report 2026-12-24: orders /home/box/Downloads/orders-2026-12-24.csv (10:20 export, 26931 rows, sha256 16ac4e559852c51bb59146296ad8623c4ddb82a84c69f52e27c50849b97566ec, created max 2026-12-24 10:13:03). Yesterday 2026-12-23 paid 105 / GMV $3,839.5 / 首购17 续费88. Kdocs (66): mt_day 2026-12-22 row labelled '202612222' (9-digit typo) now filled (郭海涛 1183.49/6, 朱惠泽 120.61/3, 熊双双 2110.57/11, 总消耗 3414.67, 20单); label normalized to 20261222 only in local TSV copy, raw TSV archived. mt_day 2026-12-23 row (typo 202612223) empty. No new official bill: window 2026-06-05..2026-12-22 with 12-21 gap; 12-23 not issued. Recommended take 0.847/0.894. Stock n=4994 UID=4911 sum_net=532486.53.",
+  "generated_at_pack": "2026-12-24T15:52:36+08:00",
+  "base": "live main f2c737c (morning report 2026-12-24). Afternoon report 2026-12-24: orders /home/box/Downloads/orders-2026-12-24.csv (15:49 export, 26983 rows, sha256 69ae617427f2b7e137b547bdd3208ae015314d7268bfb20315cac945b5a382ce, created max 2026-12-24 15:08:28; morning export backed up as orders-2026-12-24.morning-1020.csv). 52 new orders vs morning, all created 2026-12-24 and paid; one 2026-12-22 paid order gained a PAYERMAX_REFUND note in 失败原因. Yesterday 2026-12-23 unchanged: paid 105 / GMV $3,839.5 / 首购17 续费88. Kdocs (67) 15:50 byte-identical to morning (66). mt_day 2026-12-23 row (typo 202612223) still empty for 郭海涛/朱惠泽/熊双双. No new official bill: window 2026-06-05..2026-12-22 with 12-21 gap; 12-23 not issued. Recommended take 0.847/0.894. Stock n=4994; stock csv unchanged, json/meta only metadata counters.",
   "invariants": {
     "n_customers": 4948,
     "n_unique_uids": 4865,
@@ -30,21 +30,18 @@
     "plans": "subscription_plans_20261211.xlsx (12072 rows / 8988 UIDs)",
     "userid_blacklist": "userid_blacklist_20261211.xlsx (421)",
     "card_blacklist": "card_blacklist_20261211.xlsx (21)",
-    "orders": "/home/box/Downloads/orders-2026-12-24.csv (morning export 10:20, 26931 rows, sha256 16ac4e559852c51bb59146296ad8623c4ddb82a84c69f52e27c50849b97566ec)",
+    "orders": "/home/box/Downloads/orders-2026-12-24.csv (afternoon export 15:49, 26983 rows, sha256 69ae617427f2b7e137b547bdd3208ae015314d7268bfb20315cac945b5a382ce)",
     "bill_20261219": "/home/box/Downloads/20260526P01B66000028000016_20261219_20261219.zip sha256 c142a46f2568aa9516e33e3c69512210a8a4f87250d5a626313d9f0f618501f3",
     "bill_20261218": "/home/box/Downloads/20260526P01B66000028000016_20261218_20261218.zip sha256 5fcf4f2d67a9c77e073a8e9699d71f4bfc07c8edb18f2e1fb0b233cc724e5538",
     "bill_20261220": "/home/box/Downloads/20260526P01B66000028000016_20261220_20261220.zip",
-    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (66).xlsx sha256 17425581a00cc55d238a819de29f17760012edf58ed6f06d911eb99aa69de09f"
+    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (67).xlsx sha256 17425581a00cc55d238a819de29f17760012edf58ed6f06d911eb99aa69de09f"
   },
   "changed_files": [
     "index.html",
     "payback.html",
     "finance.html",
     "stock_customers.json",
-    "stock_customers.csv",
     "stock_customers_meta.json",
-    "real_renewal_rate.json",
-    "ops_spend_embed.json",
     "FILE_MANIFEST.json"
   ],
   "recommended_take": {
@@ -54,18 +51,18 @@
   "files": [
     {
       "name": "index.html",
-      "bytes": 2994204,
-      "sha256": "cb8deb1e45a935aedcfc2f9b0cdf1d6d1914df6532981628a9497128e3f6a16f"
+      "bytes": 2994301,
+      "sha256": "fcb60703c158550186504ef5662704d3c502d3be5dd1a64737124463f18dd0d1"
     },
     {
       "name": "payback.html",
       "bytes": 15124,
-      "sha256": "0c20845a4755791dcd7f4676ceb94ff8c9541061af5f58368dccd63bdc2f5a3b"
+      "sha256": "084237d29fb4f0eced819ad0825104e9a2bfa3d7c3ef27e254621ef34ab21dad"
     },
     {
       "name": "finance.html",
-      "bytes": 10811,
-      "sha256": "c12d59cdf96968c435c7ed93ca369039c317e9af2d2dca9d5d5f597a2b93c2cf"
+      "bytes": 10813,
+      "sha256": "f01862830b4ef33da823e274f7ace5a2ce2585dc43f7fd8c98cb0f941e9ddd3f"
     },
     {
       "name": "customers.html",
@@ -75,7 +72,7 @@
     {
       "name": "stock_customers.json",
       "bytes": 3218232,
-      "sha256": "8240a4b552b03347dd177778892c26092944af948c64442218c4b21922900539"
+      "sha256": "aed6e570f1cd28f411ddc51e82dcc05e5e7fc5bfc224ffb0f41d223a48bc17d3"
     },
     {
       "name": "stock_customers.csv",
@@ -85,7 +82,7 @@
     {
       "name": "stock_customers_meta.json",
       "bytes": 13279,
-      "sha256": "ee8e06b374224e778a92915ebce7b319c5ed8a37323c2a47ddc8aa6ffa32e4ee"
+      "sha256": "bddc033b7029da5d787f67fc37224d4eea5b56a8e14ae8ef0675e2a76306cc16"
     },
     {
       "name": "refund_by_tier_embed.json",
@@ -128,6 +125,6 @@
       "sha256": "ad5efbafc8b131097eed942e7a0155078128e93d5ad66f8e147cdd1baaf3aded"
     }
   ],
-  "correction_note": "Morning 2026-12-24: rebuilt index/payback (run_rebuild), stock (build_stock_customers), refund tier, real_renewal_rate, finance (refresh_overnight) from orders-2026-12-24.csv. Stock figures unchanged (n=4994, sum_net 532486.53); one expired path (UID 388981) 已过期时间 updated 2026-12-17 21:10 -> 2026-12-23 21:21 from a later platform attempt. Bill window unchanged 2026-06-05..2026-12-22 (12-21 gap). CAC 160, take 0.847/0.894.",
-  "ops_spend_note": "Ops spend: Kdocs (66) 2026-12-24 ~10:20. mt_day 2026-12-21 complete ($1,610.28 / 24单). mt_day 2026-12-22 complete ($3,414.67 / 20单) after normalizing typo label 202612222 -> 20261222 in local TSV only. mt_day 2026-12-23 (typo 202612223) empty, not complete. CAC 160 unchanged."
+  "correction_note": "Afternoon 2026-12-24: rebuilt index/payback (run_rebuild), stock (build_stock_customers), refund tier, real_renewal_rate, finance (refresh_overnight) from afternoon orders export. Changes vs morning reflect 52 paid orders created on 2026-12-24 (today, partial). Bill window unchanged 2026-06-05..2026-12-22 (12-21 gap). CAC 160, take 0.847/0.894.",
+  "ops_spend_note": "Ops spend: Kdocs (67) 2026-12-24 15:50, identical to (66). mt_day 2026-12-22 complete ($3,414.67 / 20单). mt_day 2026-12-23 (typo 202612223) empty, not complete. CAC 160 unchanged."
 }
