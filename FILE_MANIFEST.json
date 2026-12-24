@@ -1,30 +1,30 @@
 {
-  "package": "dashboard_afternoon_2026-12-24",
-  "sc_v": "20261224-afternoon",
-  "generated_at_stock": "2026-12-22T01:32:56.469543+08:00",
-  "generated_at_pack": "2026-12-24T15:52:36+08:00",
-  "base": "live main f2c737c (morning report 2026-12-24). Afternoon report 2026-12-24: orders /home/box/Downloads/orders-2026-12-24.csv (15:49 export, 26983 rows, sha256 69ae617427f2b7e137b547bdd3208ae015314d7268bfb20315cac945b5a382ce, created max 2026-12-24 15:08:28; morning export backed up as orders-2026-12-24.morning-1020.csv). 52 new orders vs morning, all created 2026-12-24 and paid; one 2026-12-22 paid order gained a PAYERMAX_REFUND note in 失败原因. Yesterday 2026-12-23 unchanged: paid 105 / GMV $3,839.5 / 首购17 续费88. Kdocs (67) 15:50 byte-identical to morning (66). mt_day 2026-12-23 row (typo 202612223) still empty for 郭海涛/朱惠泽/熊双双. No new official bill: window 2026-06-05..2026-12-22 with 12-21 gap; 12-23 not issued. Recommended take 0.847/0.894. Stock n=4994; stock csv unchanged, json/meta only metadata counters.",
+  "package": "dashboard_overnight_2026-12-25",
+  "sc_v": "20261225-overnight",
+  "generated_at_stock": "2026-12-25T01:32:32.075683+08:00",
+  "generated_at_pack": "2026-12-25T01:33:22+08:00",
+  "base": "live main d7f23da (afternoon report 2026-12-24). Overnight 2026-12-25: ingested official PayerMax bill 2026-12-21 (zip sha256 69c6b42e2d855586a19818cb1638a2efb361893aab5ee2de0fed4768f8486eac; 2580 rows, SUCCESS 125 / $3,500.50). Orders auto-picked /home/box/Downloads/orders-2026-12-24.csv. Window 2026-06-05..2026-12-22, 201 days; 12-23 and 12-24 not yet on server. Take full 0.847->0.846, fee+refund 0.894->0.893.",
   "invariants": {
-    "n_customers": 4948,
-    "n_unique_uids": 4865,
-    "sum_net": 525821.17,
-    "sum_gmv": 629596.13,
-    "sum_refund": 36422.0,
-    "bill_day_max": 20261220,
-    "as_of_end": "2026-12-20 23:59:59",
+    "n_customers": 4994,
+    "n_unique_uids": 4911,
+    "sum_net": 531153.65,
+    "sum_gmv": 637713.73,
+    "sum_refund": 37673.6,
+    "bill_day_max": 20261222,
+    "as_of_end": "2026-12-22 23:59:59",
     "blacklist_paths": 426,
-    "blacklist_no_paths": 4348,
-    "blacklist_blank_paths": 159,
+    "blacklist_no_paths": 4350,
+    "blacklist_blank_paths": 218,
     "blacklist_uids": 421,
     "card_blacklist_n": 21,
     "gap_bill_days": [],
-    "gap_note": "Official bill 2026-12-20 ingested (downloaded 2026-12-22 01:31, landed 2026-12-21 15:30): MIP SUCCESS 101 / $3,704.90 = platform paid 12-20 101 / $3,704.90, 101/101 matched. Official window 2026-06-05..2026-12-20, 199 bill days, 0 gaps. 2026-12-21 official bill not yet listed; finance 14-day P&L shows 2026-12-21 as 估算."
+    "gap_note": "Official bill 2026-12-21 ingested 2026-12-25 01:31 (server landed 2026-12-24 07:59:54, previously missing). Official window 2026-06-05..2026-12-22, 201 bill days, 0 internal gaps. 2026-12-23 and 2026-12-24 official bills not yet listed on mgr bill-files. Recommended take 0.846/0.893."
   },
   "status_counts": {
-    "生效中": 4047,
-    "已过期": 378,
-    "收单": 347,
-    "空白": 176
+    "空白": 220,
+    "已过期": 379,
+    "收单": 348,
+    "生效中": 4047
   },
   "sources": {
     "plans": "subscription_plans_20261211.xlsx (12072 rows / 8988 UIDs)",
@@ -34,35 +34,40 @@
     "bill_20261219": "/home/box/Downloads/20260526P01B66000028000016_20261219_20261219.zip sha256 c142a46f2568aa9516e33e3c69512210a8a4f87250d5a626313d9f0f618501f3",
     "bill_20261218": "/home/box/Downloads/20260526P01B66000028000016_20261218_20261218.zip sha256 5fcf4f2d67a9c77e073a8e9699d71f4bfc07c8edb18f2e1fb0b233cc724e5538",
     "bill_20261220": "/home/box/Downloads/20260526P01B66000028000016_20261220_20261220.zip",
-    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (67).xlsx sha256 17425581a00cc55d238a819de29f17760012edf58ed6f06d911eb99aa69de09f"
+    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (67).xlsx sha256 17425581a00cc55d238a819de29f17760012edf58ed6f06d911eb99aa69de09f",
+    "bill_20261221": "/home/box/Downloads/20260526P01B66000028000016_20261221_20261221.zip sha256 69c6b42e2d855586a19818cb1638a2efb361893aab5ee2de0fed4768f8486eac"
   },
   "changed_files": [
     "index.html",
     "payback.html",
     "finance.html",
     "stock_customers.json",
+    "stock_customers.csv",
     "stock_customers_meta.json",
+    "refund_by_tier.json",
+    "refund_by_tier_embed.json",
+    "real_renewal_rate.json",
     "FILE_MANIFEST.json"
   ],
   "recommended_take": {
-    "fee_refund": 0.894,
-    "full_cost": 0.847
+    "fee_refund": 0.893,
+    "full_cost": 0.846
   },
   "files": [
     {
       "name": "index.html",
-      "bytes": 2994301,
-      "sha256": "fcb60703c158550186504ef5662704d3c502d3be5dd1a64737124463f18dd0d1"
+      "bytes": 2994280,
+      "sha256": "707b3f0ad3478a834c395a20d06235c27f29b46d386f11bd7a06add721fbc3ee"
     },
     {
       "name": "payback.html",
-      "bytes": 15124,
-      "sha256": "084237d29fb4f0eced819ad0825104e9a2bfa3d7c3ef27e254621ef34ab21dad"
+      "bytes": 15123,
+      "sha256": "1cff70f3f89145c9afd6bf365aae81d7897d050d0e2dc1e4427e0bd3e126371b"
     },
     {
       "name": "finance.html",
-      "bytes": 10813,
-      "sha256": "f01862830b4ef33da823e274f7ace5a2ce2585dc43f7fd8c98cb0f941e9ddd3f"
+      "bytes": 10805,
+      "sha256": "690894f47def33120091413a46864521843e0225b3a562a7559e7fd5f953ed96"
     },
     {
       "name": "customers.html",
@@ -71,33 +76,33 @@
     },
     {
       "name": "stock_customers.json",
-      "bytes": 3218232,
-      "sha256": "aed6e570f1cd28f411ddc51e82dcc05e5e7fc5bfc224ffb0f41d223a48bc17d3"
+      "bytes": 3216750,
+      "sha256": "912016eacc7fca1192954bd6aa627682376616c131f30f9f3503c9b3aeb8f342"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 970944,
-      "sha256": "d064987769ff8787764e230add79a7a43589d5813be604ffaaf6a25e6ccc491c"
+      "bytes": 970813,
+      "sha256": "cb0f1581ac971fe2fbd2b7970f6b25dbb16b0851a9cbb7d25e22b205bbe323ae"
     },
     {
       "name": "stock_customers_meta.json",
-      "bytes": 13279,
-      "sha256": "bddc033b7029da5d787f67fc37224d4eea5b56a8e14ae8ef0675e2a76306cc16"
+      "bytes": 10987,
+      "sha256": "79e199210d3f4e58327f12c2a9c856a0a682b6b433fcda8d12a33021c36acbc6"
     },
     {
       "name": "refund_by_tier_embed.json",
       "bytes": 3988,
-      "sha256": "7c42273338e0bea2b287ed406ce96880503d3594b45a80f28e238735dcd1b52b"
+      "sha256": "ba381d5f210f0eb667109852cc4f3d2d034fa2e331b9c531a7e2b9ac8ce9439d"
     },
     {
       "name": "refund_by_tier.json",
       "bytes": 5068,
-      "sha256": "d3a109e76fcd3ff0f20aab0852eb1273920b920546cbdd90e23c6f69bda0630a"
+      "sha256": "0581dd6370227e4f8538f3f84b5a5425587a8c1f038dfd902508eb799d24d096"
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 2403220,
-      "sha256": "954a64d969ac32375531414d31d85e5a5c368bd5b04b1f5942d601f4a509e123"
+      "bytes": 2403254,
+      "sha256": "6350f8200ed14b64351dda174cd92b20e803687e1ef63ba3400fd28d2ae3d558"
     },
     {
       "name": "ops_spend_embed.json",
