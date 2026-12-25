@@ -1,9 +1,9 @@
 {
-  "package": "dashboard_overnight_2026-12-25",
-  "sc_v": "20261225-overnight",
+  "package": "dashboard_morning_2026-12-25",
+  "sc_v": "20261225-morning",
   "generated_at_stock": "2026-12-25T01:32:32.075683+08:00",
-  "generated_at_pack": "2026-12-25T01:33:22+08:00",
-  "base": "live main d7f23da (afternoon report 2026-12-24). Overnight 2026-12-25: ingested official PayerMax bill 2026-12-21 (zip sha256 69c6b42e2d855586a19818cb1638a2efb361893aab5ee2de0fed4768f8486eac; 2580 rows, SUCCESS 125 / $3,500.50). Orders auto-picked /home/box/Downloads/orders-2026-12-24.csv. Window 2026-06-05..2026-12-22, 201 days; 12-23 and 12-24 not yet on server. Take full 0.847->0.846, fee+refund 0.894->0.893.",
+  "generated_at_pack": "2026-12-25T10:29:26+08:00",
+  "base": "live main 783cde0 (overnight 2026-12-25). Morning report 2026-12-25: orders /home/box/Downloads/orders-2026-12-25.csv (10:24, 27062 rows, sha256 4469caa39a743913a263765423e26eaa6b90a30ee5bdb72ae6f671d5a1022ef8, max created 2026-12-25 10:19:52). Yesterday 2026-12-24 paid 115 / GMV 4563.5 / first 1 / renew 114. Kdocs (68) 10:26: mt_day 2026-12-23 now complete 771.78/4; mt_day 2026-12-24 unfilled. Official bills 2026-12-23 and 2026-12-24 not listed on mgr bill-files at 10:30. Bill window unchanged 2026-06-05..2026-12-22. Take 0.846/0.893. CAC 160.",
   "invariants": {
     "n_customers": 4994,
     "n_unique_uids": 4911,
@@ -18,7 +18,7 @@
     "blacklist_uids": 421,
     "card_blacklist_n": 21,
     "gap_bill_days": [],
-    "gap_note": "Official bill 2026-12-21 ingested 2026-12-25 01:31 (server landed 2026-12-24 07:59:54, previously missing). Official window 2026-06-05..2026-12-22, 201 bill days, 0 internal gaps. 2026-12-23 and 2026-12-24 official bills not yet listed on mgr bill-files. Recommended take 0.846/0.893."
+    "gap_note": "Official window 2026-06-05..2026-12-22, 201 bill days, 0 internal gaps. On 2026-12-25 10:30 Asia/Shanghai, mgr bill-files still does not list official bills for 2026-12-23 or 2026-12-24. Recommended take 0.846/0.893."
   },
   "status_counts": {
     "空白": 220,
@@ -40,12 +40,7 @@
   "changed_files": [
     "index.html",
     "payback.html",
-    "finance.html",
-    "stock_customers.json",
-    "stock_customers.csv",
-    "stock_customers_meta.json",
-    "refund_by_tier.json",
-    "refund_by_tier_embed.json",
+    "ops_spend_embed.json",
     "real_renewal_rate.json",
     "FILE_MANIFEST.json"
   ],
@@ -56,13 +51,13 @@
   "files": [
     {
       "name": "index.html",
-      "bytes": 2994280,
-      "sha256": "707b3f0ad3478a834c395a20d06235c27f29b46d386f11bd7a06add721fbc3ee"
+      "bytes": 3005968,
+      "sha256": "9027f5277858ff9960dc2fe53acd902fbfc1d2a1e7b249b78e3372e2ff558f60"
     },
     {
       "name": "payback.html",
       "bytes": 15123,
-      "sha256": "1cff70f3f89145c9afd6bf365aae81d7897d050d0e2dc1e4427e0bd3e126371b"
+      "sha256": "5185b91e1af15f01918242b6d9099583a94f1a56c69bb66ab79c3511a0a3de93"
     },
     {
       "name": "finance.html",
@@ -101,13 +96,13 @@
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 2403254,
-      "sha256": "6350f8200ed14b64351dda174cd92b20e803687e1ef63ba3400fd28d2ae3d558"
+      "bytes": 2410900,
+      "sha256": "e7508a2a3e4ed7780ce66978536157b4c5abc1bd8c0e1321d9de99dd48db9423"
     },
     {
       "name": "ops_spend_embed.json",
-      "bytes": 63775,
-      "sha256": "f4e2bbfcdb3e2f74b9b70a9d573b398683a9933123dcfa059a2eb9c36ec733d6"
+      "bytes": 64651,
+      "sha256": "18be038132a8a0932519094cdfd35b1c6accbfdb61967dedd4b62ba301a9498f"
     },
     {
       "name": "card_blacklist.json",
