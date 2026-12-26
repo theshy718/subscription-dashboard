@@ -1,28 +1,30 @@
 {
-  "package": "dashboard_afternoon_2026-12-25",
-  "sc_v": "20261225-afternoon",
-  "generated_at_stock": "2026-12-25T01:32:32.075683+08:00",
-  "generated_at_pack": "2026-12-25T15:56:29+08:00",
-  "base": "live main 2af7e0c (morning report 2026-12-25). Afternoon report 2026-12-25: orders /home/box/Downloads/orders-2026-12-25.csv (15:51 export, 27086 rows, sha256 5824360ea9f417cf538a8ef0ed511ef159c6fa4edc8448c072fa2cd6a0f9adcc, created max 2026-12-25 15:01:23; morning export backed up as orders-2026-12-25.morning-1024.csv). 24 new orders vs morning, all created 2026-12-25 and paid. Yesterday 2026-12-24 unchanged: paid 115 / GMV $4,563.5 / 首购1 续费114. Kdocs (69) 15:51 byte-identical to morning (68). mt_day 2026-12-24 empty for 郭海涛/朱惠泽/熊双双. Official bill 2026-12-24 landed 2026-12-25 15:30 (zip sha256 e5748b937888c621939f5d469e00b6fb434efc8c2ae912d9de5c9d58e7002f86) and was ingested; 2026-12-23 still missing. Bill window 2026-06-05..2026-12-24, 202 bill days ingested, gap 12-23. Gross $642,157.83, Final Net $542,740.63. Recommended take 0.845/0.893. Stock n=5012 UID 4929 sum_net $538,480.53; status 生效中4047/已过期380/收单348/空白237.",
+  "package": "dashboard_morning_2026-12-26",
+  "sc_v": "20261226-morning",
+  "generated_at_stock": "2026-12-26T10:37:22.934911+08:00",
+  "generated_at_pack": "2026-12-26T10:42:44+08:00",
+  "base": "live main 773cf2e (afternoon report 2026-12-25). Morning report 2026-12-26: orders /home/box/Downloads/orders-2026-12-26.csv (10:23 export, 27155 rows, sha256 39e91dc6d2785bb1b949b8f40da22bf536b4df7dafe08d30204979ce6daabcf8, created max 2026-12-26 10:19:28). Vs afternoon orders-2026-12-25.csv: +69 ids (9 paid renewals created 2026-12-25 after 15:01, 60 paid renewals created 2026-12-26), 0 missing old ids, 0 status changes. Yesterday 2026-12-25 paid 88 / GMV $3,511.2 / 首购0 续费88, all $39.9 renewals. Kdocs (70): mt_day 2026-12-23 complete ($771.78 / 4单). mt_day 2026-12-24 partial (朱惠泽 128.21/1; 郭海涛 and 熊双双 empty), not complete. mt_day 2026-12-25 empty, not complete; morning digest omitted 💸. 9-digit labels 202612222..202612228 normalized to 8 digits in working TSV only; raw TSV archived. No new official bill: window 2026-06-05..2026-12-24, 202 bill days ingested, gap 2026-12-23. Recommended take 0.845/0.893. Stock n=5012 UID=4929 sum_net=538480.53.",
   "invariants": {
-    "n_customers": 4994,
-    "n_unique_uids": 4911,
-    "sum_net": 531153.65,
-    "sum_gmv": 637713.73,
-    "sum_refund": 37673.6,
-    "bill_day_max": 20261222,
-    "as_of_end": "2026-12-22 23:59:59",
+    "n_customers": 5012,
+    "n_unique_uids": 4929,
+    "sum_net": 538480.53,
+    "sum_gmv": 646116.73,
+    "sum_refund": 37932.9,
+    "bill_day_max": 20261224,
+    "as_of_end": "2026-12-24 23:59:59",
     "blacklist_paths": 426,
-    "blacklist_no_paths": 4350,
-    "blacklist_blank_paths": 218,
+    "blacklist_no_paths": 4351,
+    "blacklist_blank_paths": 235,
     "blacklist_uids": 421,
     "card_blacklist_n": 21,
-    "gap_bill_days": [],
-    "gap_note": "Official window 2026-06-05..2026-12-22, 201 bill days, 0 internal gaps. On 2026-12-25 10:30 Asia/Shanghai, mgr bill-files still does not list official bills for 2026-12-23 or 2026-12-24. Recommended take 0.846/0.893."
+    "gap_bill_days": [
+      20261223
+    ],
+    "gap_note": "Official window 2026-06-05..2026-12-24, 202 bill days ingested, gap 2026-12-23 still missing. No newer bill file on disk as of morning 2026-12-26. Recommended take 0.845/0.893."
   },
   "status_counts": {
-    "空白": 220,
-    "已过期": 379,
+    "空白": 237,
+    "已过期": 380,
     "收单": 348,
     "生效中": 4047
   },
@@ -30,11 +32,11 @@
     "plans": "subscription_plans_20261211.xlsx (12072 rows / 8988 UIDs)",
     "userid_blacklist": "userid_blacklist_20261211.xlsx (421)",
     "card_blacklist": "card_blacklist_20261211.xlsx (21)",
-    "orders": "/home/box/Downloads/orders-2026-12-25.csv (afternoon export 15:51, 27086 rows, sha256 5824360ea9f417cf538a8ef0ed511ef159c6fa4edc8448c072fa2cd6a0f9adcc)",
+    "orders": "/home/box/Downloads/orders-2026-12-26.csv (morning export 10:23, 27155 rows, sha256 39e91dc6d2785bb1b949b8f40da22bf536b4df7dafe08d30204979ce6daabcf8)",
     "bill_20261219": "/home/box/Downloads/20260526P01B66000028000016_20261219_20261219.zip sha256 c142a46f2568aa9516e33e3c69512210a8a4f87250d5a626313d9f0f618501f3",
     "bill_20261218": "/home/box/Downloads/20260526P01B66000028000016_20261218_20261218.zip sha256 5fcf4f2d67a9c77e073a8e9699d71f4bfc07c8edb18f2e1fb0b233cc724e5538",
     "bill_20261220": "/home/box/Downloads/20260526P01B66000028000016_20261220_20261220.zip",
-    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (69).xlsx sha256 1dbeb19ea4b09e1828e73e457ebe30c52ea3b86d3cd973d0ea3bd71fa90cfece",
+    "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (70).xlsx sha256 3310180595321afb927ccdcdc2dd1472de346bb881534f0eb2790976f6740752",
     "bill_20261221": "/home/box/Downloads/20260526P01B66000028000016_20261221_20261221.zip sha256 69c6b42e2d855586a19818cb1638a2efb361893aab5ee2de0fed4768f8486eac"
   },
   "changed_files": [
@@ -47,27 +49,28 @@
     "refund_by_tier_embed.json",
     "refund_by_tier.json",
     "real_renewal_rate.json",
+    "ops_spend_embed.json",
     "FILE_MANIFEST.json"
   ],
   "recommended_take": {
     "fee_refund": 0.893,
-    "full_cost": 0.846
+    "full_cost": 0.845
   },
   "files": [
     {
       "name": "index.html",
-      "bytes": 3006044,
-      "sha256": "7540b0a62ecd9e763acdfb0df06226414da4f425bb73fb8860ec4f14d618890e"
+      "bytes": 3066874,
+      "sha256": "7b5a6fa8126d5efd59bacbf82eb731705e93a83609939ded12e9567eae8f5b14"
     },
     {
       "name": "payback.html",
       "bytes": 15124,
-      "sha256": "73609a042b92650e54c71f65856dcc616e0a3b675327ecd7d7084c9d72188c20"
+      "sha256": "b40eb5efb3e46de11ec84eda79d7dc7a1512d7ccc90ff6e8171a2259aca95644"
     },
     {
       "name": "finance.html",
-      "bytes": 10806,
-      "sha256": "bbac4c467d648243ed48fea7a0269ff0b939cf26f7d831dc71e658f42c1a954e"
+      "bytes": 10812,
+      "sha256": "29ee17120ea638360f9511079a24cc943bb0a7ec0fb65da43cbfb682c934c6fc"
     },
     {
       "name": "customers.html",
@@ -76,38 +79,38 @@
     },
     {
       "name": "stock_customers.json",
-      "bytes": 3229481,
-      "sha256": "e8b198da661c6c665ae46e7f4df758e671f07c86170fc24d65181c703fd68314"
+      "bytes": 3229482,
+      "sha256": "4552f6333a18bd8a0b884a9fe26bef86c06712e8c31455aec056676027104789"
     },
     {
       "name": "stock_customers.csv",
       "bytes": 974485,
-      "sha256": "01738b44de989b02fe1ac3e3e11f8d6ba27cbc0a0588d8461e2c04a244e5c0b6"
+      "sha256": "0d304e1958ed0ab8aab670e91f3370540dd270c16a2549cadab7770ebaf3edcd"
     },
     {
       "name": "stock_customers_meta.json",
-      "bytes": 12703,
-      "sha256": "65255828e11a2b879b454bf00b7ce59154a27832a7c7d0b194023c7ecb9f803d"
+      "bytes": 12704,
+      "sha256": "3b5872fa1cd0ff719a380d89bea5241a5f60ddf70f7c64cb8b4301c31cd538ab"
     },
     {
       "name": "refund_by_tier_embed.json",
       "bytes": 3987,
-      "sha256": "6ea076dca6dbf66c5279fd2b0c1ecdca456fcbef170d903dd018a7656f6acc83"
+      "sha256": "b100ae3c3dc0562f38f163b369d7a708896d7ab34f3114b4520a46b1cf42483a"
     },
     {
       "name": "refund_by_tier.json",
       "bytes": 5067,
-      "sha256": "862e1ce2e254dbb92ef2e5f5e4dd02c06580c83949c6cf646f9d3a3f6771dbad"
+      "sha256": "23d7dd1d1a3bfc96e7f4bad6a0833d4e451fd5fb13f34ec1cd46e5e8ceeaf14f"
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 2410922,
-      "sha256": "aa04eb86b0c5c751afba7743040eb532370c5becbc36999c5e21e8d2f8545413"
+      "bytes": 2481264,
+      "sha256": "3dedb9abcd6dbef784deccdb07a7f8fe62086799fe632ea7974c7d7b3b21bbac"
     },
     {
       "name": "ops_spend_embed.json",
-      "bytes": 64651,
-      "sha256": "18be038132a8a0932519094cdfd35b1c6accbfdb61967dedd4b62ba301a9498f"
+      "bytes": 66387,
+      "sha256": "780b2a4daac648f9b25b9a6250b8de333d67117735fe7609c430cb106c6f6720"
     },
     {
       "name": "card_blacklist.json",
@@ -130,6 +133,6 @@
       "sha256": "ad5efbafc8b131097eed942e7a0155078128e93d5ad66f8e147cdd1baaf3aded"
     }
   ],
-  "correction_note": "Afternoon 2026-12-24: rebuilt index/payback (run_rebuild), stock (build_stock_customers), refund tier, real_renewal_rate, finance (refresh_overnight) from afternoon orders export. Changes vs morning reflect 52 paid orders created on 2026-12-24 (today, partial). Bill window unchanged 2026-06-05..2026-12-22 (12-21 gap). CAC 160, take 0.847/0.894.",
-  "ops_spend_note": "Ops spend: Kdocs (69) identical to morning (68). mt_day 2026-12-23 complete ($771.78 / 4单). mt_day 2026-12-24 empty. CAC 160 unchanged."
+  "correction_note": "Morning 2026-12-26: rebuilt index/payback (run_rebuild), finance (refresh_overnight), stock (build_stock_customers), refund tier, real_renewal_rate, ops spend from orders-2026-12-26.csv. Stock n/UID/sum_net unchanged (5012 / 4929 / 538480.53); one expired path UID 94239 已过期时间 updated 2026-12-19 04:16:55 -> 2026-12-26 04:16:54. Bill window unchanged 2026-06-05..2026-12-24 (gap 12-23). CAC 160, take 0.845/0.893. Not pushed.",
+  "ops_spend_note": "Ops spend: Kdocs (70) 2026-12-26 10:25. mt_day 2026-12-23 complete ($771.78 / 4单). mt_day 2026-12-24 partial: 朱惠泽 128.21/1, 郭海涛 empty, 熊双双 empty, total 128.21/1, not complete. mt_day 2026-12-25 all empty, not complete. Typo labels normalized locally. CAC 160 unchanged."
 }
