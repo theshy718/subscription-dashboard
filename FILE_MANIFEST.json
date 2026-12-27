@@ -1,15 +1,15 @@
 {
-  "package": "dashboard_afternoon_2026-12-27",
-  "sc_v": "20261227-afternoon",
-  "generated_at_stock": "2026-12-27T15:57:29.878146+08:00",
-  "generated_at_pack": "2026-12-27T16:00:07+08:00",
-  "base": "live main 04cd6f9 (morning 2026-12-27). Afternoon report 2026-12-27 for yesterday 2026-12-26. Orders /home/box/Downloads/orders-2026-12-27.csv (15:54 afternoon export, 27272 rows, sha256 489942fd895bfdc6e7fe7bbe81e273914534acd8122809df1d9279b14d67c55b). Vs morning export: +28 new ids, all paid and created 2026-12-27; 0 missing; 0 existing-row changes. Yesterday 2026-12-26 unchanged: paid 109 / GMV $4,329.1 / first 1 / renew 108. Kdocs (73) byte-identical to morning (72); mt_day 2026-12-26 all three operators empty. Official bill page newest is 2026-12-25; 2026-12-23 still missing; 2026-12-26 not listed. Stock rows unchanged n=5012 UID=4929 sum_net=541708.35. Take 0.846/0.894. CAC 160.",
+  "package": "dashboard_overnight_2026-12-28",
+  "sc_v": "20261228-overnight",
+  "generated_at_stock": "2026-12-28T01:30:49.988260+08:00",
+  "generated_at_pack": "2026-12-28T01:32:12+08:00",
+  "base": "live main 35aec76 (afternoon report 2026-12-27). Overnight 2026-12-28: ingested official PayerMax bill 2026-12-23 (zip sha256 95ef28ba89abd2463962b342ba800096899c531ce53fa19dc8371f2f86fbfa9b; 2649 rows, MIP SUCCESS 105 / $3839.50). Orders auto-picked /home/box/Downloads/orders-2026-12-27.csv. Window 2026-06-05..2026-12-25, 204 days, internal gap 2026-12-23 filled; 2026-12-26 and 2026-12-27 not yet published. Gross $649,508.53, Final Net $549,490.21. Take unchanged 0.846/0.894. Stock n=5012, UID 4929, sum_net 541708.35->541234.81, bill_day_max 20261225.",
   "invariants": {
     "n_customers": 5012,
     "n_unique_uids": 4929,
-    "sum_net": 541708.35,
+    "sum_net": 541234.81,
     "sum_gmv": 649627.93,
-    "sum_refund": 37932.9,
+    "sum_refund": 38012.7,
     "bill_day_max": 20261225,
     "as_of_end": "2026-12-25 23:59:59",
     "blacklist_paths": 426,
@@ -17,10 +17,8 @@
     "blacklist_blank_paths": 235,
     "blacklist_uids": 421,
     "card_blacklist_n": 21,
-    "gap_bill_days": [
-      20261223
-    ],
-    "gap_note": "Official PayerMax bill 2026-12-25 ingested overnight 2026-12-27 (2577 rows). Official window 2026-06-05..2026-12-25, 203 bill days ingested, internal gap 2026-12-23 still missing. 2026-12-26 bill still 暂无数据 on mgr (not yet published; outside official window). Recommended take 0.846/0.894."
+    "gap_bill_days": [],
+    "gap_note": "Official PayerMax bill 2026-12-23 ingested overnight 2026-12-28 (2649 rows, MIP SUCCESS 105 / $3,839.50, matched platform 105). Internal gap 2026-12-23 filled. Official window 2026-06-05..2026-12-25, 204 bill days ingested, no internal gap. 2026-12-26 and 2026-12-27 still 暂无数据 on mgr. Recommended take 0.846/0.894."
   },
   "status_counts": {
     "空白": 237,
@@ -32,30 +30,25 @@
     "plans": "subscription_plans_20261211.xlsx (12072 rows / 8988 UIDs)",
     "userid_blacklist": "userid_blacklist_20261211.xlsx (421)",
     "card_blacklist": "card_blacklist_20261211.xlsx (21)",
-    "orders": "/home/box/Downloads/orders-2026-12-27.csv (afternoon export 15:54, 27272 rows, sha256 489942fd895bfdc6e7fe7bbe81e273914534acd8122809df1d9279b14d67c55b)",
+    "orders": "/home/box/Downloads/orders-2026-12-27.csv",
     "bill_20261219": "/home/box/Downloads/20260526P01B66000028000016_20261219_20261219.zip sha256 c142a46f2568aa9516e33e3c69512210a8a4f87250d5a626313d9f0f618501f3",
     "bill_20261218": "/home/box/Downloads/20260526P01B66000028000016_20261218_20261218.zip sha256 5fcf4f2d67a9c77e073a8e9699d71f4bfc07c8edb18f2e1fb0b233cc724e5538",
     "bill_20261220": "/home/box/Downloads/20260526P01B66000028000016_20261220_20261220.zip",
     "kdocs_ops_spend": "/home/box/Downloads/郭海涛-熊双双-朱惠泽每日消耗开单统计 (73).xlsx sha256 3310180595321afb927ccdcdc2dd1472de346bb881534f0eb2790976f6740752",
     "bill_20261221": "/home/box/Downloads/20260526P01B66000028000016_20261221_20261221.zip sha256 69c6b42e2d855586a19818cb1638a2efb361893aab5ee2de0fed4768f8486eac",
-    "bill_20261225": "/home/box/Downloads/20260526P01B66000028000016_20261225_20261225.zip sha256 a12353df9a942c664f09f66b5346273ac46a53bbbe9b7a109ae3a38f28beeaeb"
+    "bill_20261225": "/home/box/Downloads/20260526P01B66000028000016_20261225_20261225.zip sha256 a12353df9a942c664f09f66b5346273ac46a53bbbe9b7a109ae3a38f28beeaeb",
+    "bill_20261223": "/home/box/Downloads/20260526P01B66000028000016_20261223_20261223.zip sha256 95ef28ba89abd2463962b342ba800096899c531ce53fa19dc8371f2f86fbfa9b"
   },
   "changed_files": [
     "index.html",
     "payback.html",
     "finance.html",
-    "customers.html",
     "stock_customers.json",
     "stock_customers.csv",
     "stock_customers_meta.json",
-    "refund_by_tier_embed.json",
     "refund_by_tier.json",
+    "refund_by_tier_embed.json",
     "real_renewal_rate.json",
-    "ops_spend_embed.json",
-    "card_blacklist.json",
-    "README.md",
-    "DEPLOY.md",
-    "RULES_CANONICAL.md",
     "FILE_MANIFEST.json"
   ],
   "recommended_take": {
@@ -65,18 +58,18 @@
   "files": [
     {
       "name": "index.html",
-      "bytes": 3077619,
-      "sha256": "a36c475618a1009745819c4acc76e1d7f27f7215a1dccb9b30cfe141f4793585"
+      "bytes": 3077618,
+      "sha256": "2922d194070891c10a56f4cd1982b8062d70715ea44dc208c013a838df52769b"
     },
     {
       "name": "payback.html",
       "bytes": 15124,
-      "sha256": "5e71c467fe05af902ed6d6444a2339ae1ff543c330260a7f74becbc36280e0d1"
+      "sha256": "4ae9ba92d65f7abf4237c5cb7bbed55bb85af972cc32e46ffced2af603cd87b6"
     },
     {
       "name": "finance.html",
-      "bytes": 10810,
-      "sha256": "eed3fd751df81023ef7626ac89a7110ba5faad71a5bd58e0e2ea0aac82c53663"
+      "bytes": 10801,
+      "sha256": "64b36741c51a42cb0b7e6f898cb592f4ae9e0d23d01e3e939616fdea2c3b0a51"
     },
     {
       "name": "customers.html",
@@ -85,33 +78,33 @@
     },
     {
       "name": "stock_customers.json",
-      "bytes": 3229628,
-      "sha256": "2b3820e916b2ccb4e4f960d6abb6814a64e03d05d655d2e62083760ec29bd0da"
+      "bytes": 3228502,
+      "sha256": "b5c3e7133643c11415448a0af249b7ea3b359830af9ef77c21f1ea63259392d0"
     },
     {
       "name": "stock_customers.csv",
-      "bytes": 974630,
-      "sha256": "7376200733a75ac8aa106db36ad98e99172d9ef60cabe5fdc0f9d5065fd0fe3b"
+      "bytes": 974502,
+      "sha256": "85aebfb444cec32b9deaef5c84b3de7eb0d73678c5b7f69a13941353543766ee"
     },
     {
       "name": "stock_customers_meta.json",
-      "bytes": 12705,
-      "sha256": "9b64e81d1f7a4eaa2f69bceb9cc9e2dc9a248a5adff99d08a97280283548a1eb"
+      "bytes": 10986,
+      "sha256": "bcd545ab8627ea710efd3cdfcd0906c0d74973d9d2a11da2877d51af87d9e152"
     },
     {
       "name": "refund_by_tier_embed.json",
-      "bytes": 3987,
-      "sha256": "da5b4fe5b0774a8463a789b33aedadf5f641582da87d4c477edc5f9b8e484d05"
+      "bytes": 3986,
+      "sha256": "c186824430970991d6cca390cc17f4f5afaf6e5ef7ef7dfef01520b8abf2834f"
     },
     {
       "name": "refund_by_tier.json",
-      "bytes": 5067,
-      "sha256": "8b15d12d2b93020dc44669de00ba0e65e6b2db441f537b0743bdeaeac7d7bea1"
+      "bytes": 5066,
+      "sha256": "a2f3970150d0c79b32072e9690a874c18e637eab9b5926f6d7079811a4c9871e"
     },
     {
       "name": "real_renewal_rate.json",
-      "bytes": 2481290,
-      "sha256": "a7d250d7456a6edc102949b2abd08c97535b86206ccb9982e96d644f08be7b4b"
+      "bytes": 2489086,
+      "sha256": "9121a8f73983b68c61a143c2e8cbd69fb82f1cbf05e370387a8a60afc2d82db6"
     },
     {
       "name": "ops_spend_embed.json",
@@ -139,6 +132,6 @@
       "sha256": "ad5efbafc8b131097eed942e7a0155078128e93d5ad66f8e147cdd1baaf3aded"
     }
   ],
-  "correction_note": "Afternoon 2026-12-27: rebuilt index/payback/finance from afternoon orders. Yesterday 12-26 figures unchanged. Today 12-27 new paid renewals increased dashboard GMV. Stock customer rows unchanged. ops_spend_embed unchanged.",
+  "correction_note": "Overnight 2026-12-28: ingested previously missing official bill 2026-12-23 and rebuilt finance/index/payback/stock. customers.html and ops embed unchanged. CAC 160, take 0.846/0.894.",
   "ops_spend_note": "Ops spend: Kdocs (73) 2026-12-27 15:55 identical to (72). mt_day 2026-12-26 empty for 郭海涛, 朱惠泽, 熊双双. mt_day 2026-12-25 empty for all three. mt_day 2026-12-24 partial: 朱惠泽 128.21/1 only. Last complete mt_day 2026-12-23. CAC 160 unchanged."
 }

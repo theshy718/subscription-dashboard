@@ -1,7 +1,7 @@
 {
   "title": "退款率 · 分档",
   "source": "customers/stock_customers.json",
-  "generated_at_stock": "2026-12-27T01:39:05.139261+08:00",
+  "generated_at_stock": "2026-12-28T01:30:49.988260+08:00",
   "as_of_start": "2026-06-05 00:00:00",
   "as_of_end": "2026-12-25 23:59:59",
   "as_of_end_exclusive": "2026-12-26 00:00:00",
@@ -42,10 +42,10 @@
       "renew_rate_ex_expired": 0.4019138755980861,
       "active_renewed_paths": 168,
       "paid_gmv": 26728.0,
-      "refund_amt": 1859.4,
-      "refund_rate_amt": 0.0695674947620473,
-      "refund_paths": 33,
-      "refund_path_share": 0.06889352818371608
+      "refund_amt": 1899.3,
+      "refund_rate_amt": 0.07106031128404669,
+      "refund_paths": 34,
+      "refund_path_share": 0.0709812108559499
     },
     {
       "tier": "19.9",
@@ -56,10 +56,10 @@
       "renew_rate_ex_expired": 0.6359207534913933,
       "active_renewed_paths": 1958,
       "paid_gmv": 500188.99,
-      "refund_amt": 28443.0,
-      "refund_rate_amt": 0.05686450635388836,
-      "refund_paths": 322,
-      "refund_path_share": 0.09032258064516129
+      "refund_amt": 28482.9,
+      "refund_rate_amt": 0.05694427620248099,
+      "refund_paths": 323,
+      "refund_path_share": 0.0906030855539972
     },
     {
       "tier": "29.9",
@@ -141,14 +141,14 @@
     "renew_rate_ex_expired": 0.5982209043736101,
     "active_renewed_paths": 2421,
     "paid_gmv": 649627.93,
-    "refund_amt": 37932.9,
-    "refund_rate_amt": 0.05839173201804916,
-    "refund_paths": 416,
-    "refund_path_share": 0.08300079808459697
+    "refund_amt": 38012.7,
+    "refund_rate_amt": 0.05851457156406436,
+    "refund_paths": 418,
+    "refund_path_share": 0.08339984038308061
   },
   "meta_crosscheck": {
     "sum_gmv": 649627.93,
-    "sum_refund": 37932.9,
+    "sum_refund": 38012.7,
     "n_customers": 5012,
     "drift": {
       "gmv_vs_meta": 0.0,
