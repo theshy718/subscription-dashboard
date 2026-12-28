@@ -1,7 +1,7 @@
 {
   "title": "退款率 · 分档",
   "source": "customers/stock_customers.json",
-  "generated_at_stock": "2026-12-28T01:30:49.988260+08:00",
+  "generated_at_stock": "2026-12-28T10:22:58.801104+08:00",
   "as_of_start": "2026-06-05 00:00:00",
   "as_of_end": "2026-12-25 23:59:59",
   "as_of_end_exclusive": "2026-12-26 00:00:00",
